@@ -787,6 +787,22 @@ He served under King Arthur, but parted ways with the king after he fell in the 
 #end
 
 -- ============================================================
+-- FUTURE SITES - SABER (nation overview: heroes & summons)
+-- Site IDs: 1802
+-- ============================================================
+
+#newsite 1802
+#name "Saber Heroes"
+#path 3
+#level 0
+#look -1
+#homecom 5635 -- Okita
+#homecom 5636 -- Lancelot
+#homecom 5637 -- Senji Muramasa
+#end
+
+
+-- ============================================================
 -- NATION DEFINITION
 -- ============================================================
 
@@ -809,6 +825,7 @@ Priests: Weak"
 -- Capital Magic Sites
 #startsite "Emiya Residence"
 #startsite "Avalon Haven"
+#futuresite "Saber Heroes"
 
 -- Fort Recruitment: Commanders
 #addreccom "Familiar (Fate)"
@@ -1304,7 +1321,7 @@ Each may be from different ages, but all were students of Chiron."
 #name "Hunter of the Woods"
 #fixedname "Robin Hood"
 #descr "A faceless, nameless, chivalrous thief.
-As he says himself, this young man is only one of the many "someones" that fit under the description of Robin Hood.
+As he says himself, this young man is only one of the many someones that fit under the description of Robin Hood.
 The original legend is of the chivalrous thief hiding in Sherwood Forest.
 Originally Robin Hood stood against the tyrant John Lackland, but it is said he bled to death in the Kirkless Monastery due to a conspiracy involving the abbess."
 #clearspec
@@ -1543,6 +1560,30 @@ It bridges different spaces, and allows the user to freely take any treasure fro
 
 
 -- ============================================================
+-- FUTURE SITES - ARCHER (nation overview: heroes & summons)
+-- Site IDs: 1812-1813
+-- ============================================================
+
+#newsite 1812
+#name "Archer Heroes"
+#path 1
+#level 0
+#look -1
+#homecom 5652 -- Robin Hood
+#homecom 5653 -- Atalanta
+#homecom 5654 -- Tristan
+#end
+
+#newsite 1813
+#name "Archer Summons"
+#path 1
+#level 0
+#look -1
+#homecom 2479 -- Wisdom of Divine Gift (summon spell uses monster 2479)
+#end
+
+
+-- ============================================================
 -- NATION DEFINITION
 -- ============================================================
 
@@ -1565,6 +1606,8 @@ Priests: Standard"
 -- Capital Magic Sites
 #startsite "Tohsaka Residence"
 #startsite "Independent Action"
+#futuresite "Archer Heroes"
+#futuresite "Archer Summons"
 
 -- Fort Recruitment: Commanders
 #addreccom 5600
@@ -2081,6 +2124,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 #researchbonus -8
 #eyes 4
 #unsurr 1
+#drawsize -20
 #end
 
 
@@ -2369,6 +2413,31 @@ Because of this, the spear is said to be impossible to dodge."
 #end
 
 -- ============================================================
+-- FUTURE SITES - LANCER (nation overview: heroes & summons)
+-- Site IDs: 1822-1823
+-- ============================================================
+
+#newsite 1822
+#name "Lancer Heroes"
+#path 7
+#level 0
+#look -1
+#homecom 5676 -- Scathach
+#homecom 5677 -- Karna
+#homecom 5678 -- Percival
+#end
+
+#newsite 1823
+#name "Lancer Summons"
+#path 7
+#level 0
+#look -1
+#homecom 5670 -- Maha Naga (Summon Maha Naga)
+#homecom 5671 -- Walkure Ortlinde (Ragnarok Lifprasir)
+#end
+
+
+-- ============================================================
 -- NATION DEFINITION
 -- ============================================================
 
@@ -2392,6 +2461,8 @@ Priests: Weak."
 -- Capital Magic Sites
 #startsite "Fuyuki Church"
 #startsite "Rune Arts"
+#futuresite "Lancer Heroes"
+#futuresite "Lancer Summons"
 
 -- Fort Recruitment: Commanders
 #addreccom 5600
@@ -3165,6 +3236,32 @@ By continuously summoning the personal guard he led in his lifetime as individua
 #end
 
 -- ============================================================
+-- FUTURE SITES - RIDER (nation overview: heroes & summons)
+-- Site IDs: 1832-1833
+-- ============================================================
+
+#newsite 1832
+#name "Rider Heroes"
+#path 2
+#level 0
+#look -1
+#homecom 5697 -- Achilles
+#homecom 5698 -- Ozymandias
+#homecom 5699 -- Jiang Ziya
+#end
+
+#newsite 1833
+#name "Rider Summons"
+#path 2
+#level 0
+#look -1
+#homemon "Pegasus Rider" -- Contact Pegasus Riders
+#homemon 5691 -- Uridimmu (Summon Uridimmus)
+#homecom 5692 -- Pirate Commander (Golden Wild Hunt)
+#end
+
+
+-- ============================================================
 -- NATION DEFINITION
 -- ============================================================
 
@@ -3190,6 +3287,8 @@ Both Forts and Temples cost more due to the cost of building and maintaining a s
 -- Capital Magic Sites
 #startsite "Matou Residence"
 #startsite "False Grail (Rider)"
+#futuresite "Rider Heroes"
+#futuresite "Rider Summons"
 
 -- Fort Recruitment: Commanders
 #addreccom 5600
@@ -3742,7 +3841,7 @@ He is one of the strongest Casters, but he isn't very good at magecraft. Why? Be
 #pathlevel 0 1
 #fatiguecost 100
 #effect 10001
-#damage -5712
+#damage -5600
 #nreff 502
 #restricted "Caster Faction"
 #end
@@ -3837,6 +3936,32 @@ Circe unleashes her beloved piglets to trample the boorish men she invited to he
 
 
 -- ============================================================
+-- FUTURE SITES - CASTER (nation overview: heroes & summons)
+-- Site IDs: 1842-1843
+-- ============================================================
+
+#newsite 1842
+#name "Caster Heroes"
+#path 4
+#level 0
+#look -1
+#homecom 5713 -- Tamamo no Mae
+#homecom 5714 -- Merlin
+#homecom 5715 -- Aesc
+#end
+
+#newsite 1843
+#name "Caster Summons"
+#path 4
+#level 0
+#look -1
+#homemon 5602 -- Dragon Tooth Saber (Summon Dragon Tooth Warriors)
+#homemon 5603 -- Dragon Tooth Archer
+#homemon 5604 -- Dragon Tooth Assassin
+#end
+
+
+-- ============================================================
 -- NATION DEFINITION
 -- ============================================================
 
@@ -3860,6 +3985,8 @@ Priests: Standard."
 -- Capital Magic Sites
 #startsite "Ryuudou Temple"
 #startsite "Mount Enzou"
+#futuresite "Caster Heroes"
+#futuresite "Caster Summons"
 
 -- Fort Recruitment: Commanders
 #addreccom 5600
@@ -4595,6 +4722,30 @@ By crushing the fake image that resonates with the assassination target, he curs
 #end
 
 -- ============================================================
+-- FUTURE SITES - ASSASSIN (nation overview: heroes & summons)
+-- Site IDs: 1852-1853
+-- ============================================================
+
+#newsite 1852
+#name "Assassin Heroes"
+#path 0
+#level 0
+#look -1
+#homecom 5734 -- Jing Ke
+#homecom 5735 -- Charlotte Corday
+#homecom 5736 -- Ryougi Shiki
+#end
+
+#newsite 1853
+#name "Assassin Summons"
+#path 0
+#level 0
+#look -1
+#homemon 5727 -- Soul Eater (Summon Soul Eater)
+#end
+
+
+-- ============================================================
 -- NATION DEFINITION
 -- ============================================================
 
@@ -4617,6 +4768,8 @@ Priests: Weak."
 -- Capital Magic Sites
 #startsite "Hashshashin Sect"
 #startsite "Protection of the Faith"
+#futuresite "Assassin Heroes"
+#futuresite "Assassin Summons"
 
 -- Fort Recruitment: Commanders
 #addreccom 5600
@@ -4633,9 +4786,9 @@ Priests: Weak."
 #addrecunit "Torturer"
 
 --Heroes
-#hero1 5736
-#hero2 5737
-#hero3 5738
+#hero1 5734
+#hero2 5735
+#hero3 5736
 #end
 
 -- ============================================================
@@ -5425,11 +5578,36 @@ This Noble Phantasm is imbued with Aphrodite's blessing, and anything that gets 
 #pathlevel 0 3
 #fatiguecost 1200
 #effect 10001
-#damage 5474
+#damage 5747
 #nreff 510
 #restricted "Berserker Faction"
 #onlymnr "Pygmalion’s Statue"
 #end
+
+-- ============================================================
+-- FUTURE SITES - BERSERKER (nation overview: heroes & summons)
+-- Site IDs: 1862-1863
+-- ============================================================
+
+#newsite 1862
+#name "Berserker Heroes"
+#path 8
+#level 0
+#look -1
+#homecom 5755 -- Lancelot
+#homecom 5756 -- Vlad III
+#homecom 5757 -- Cu Chulainn (Alter)
+#end
+
+#newsite 1863
+#name "Berserker Summons"
+#path 8
+#level 0
+#look -1
+#homecom 5741 -- Grand Berserker (Summon Grand Berserker)
+#homemon 5747 -- Golem (Fate) (Pygmalion Chisel Out)
+#end
+
 
 -- ============================================================
 -- NATION DEFINITION
@@ -5450,13 +5628,12 @@ Priests: Weak."
 #addgod "Immortal Great Hero"
 #addgod "Queen of the Fay"
 #addgod "Pygmalion’s Statue"
-#hero1 5755
-#hero2 5756
-#hero3 5757
 
 -- Capital Magic Sites
 #startsite "Einzbern Residence"
 #startsite "Mad Enhancement"
+#futuresite "Berserker Heroes"
+#futuresite "Berserker Summons"
 
 -- Fort Recruitment: Commanders
 #addreccom 5600
@@ -6179,6 +6356,22 @@ Its strength is proportional to the user's heart. As long as the heart does not 
 #end
 
 -- ============================================================
+-- FUTURE SITES - EXTRA I (nation overview: heroes & summons)
+-- Site IDs: 1874
+-- ============================================================
+
+#newsite 1874
+#name "Extra I Heroes"
+#path 6
+#level 0
+#look -1
+#homecom 5777 -- Edmond Dantes
+#homecom 5778 -- Ying Zheng
+#homecom 5779 -- Arcueid Brunestud
+#end
+
+
+-- ============================================================
 -- NATION DEFINITION
 -- ============================================================
 
@@ -6206,6 +6399,7 @@ Priests: Strong"
 
 -- Capital Magic Sites
 #startsite "Holy Church"
+#futuresite "Extra I Heroes"
 #futuresite "Oblivion Correction"
 #futuresite "Ruler's Authority"
 #futuresite "Self-Field Defense"
@@ -6361,6 +6555,7 @@ It was known as a being that killed all who approached it instantly, no magus st
 #corpseeater 20
 #deadhp 1
 #maxdeadhp 150
+#maxage 5000
 #clearmagic
 #magicskill 4 3
 #magicskill 5 3
@@ -6805,7 +7000,7 @@ In other words, she exists infinitely within the universe that is herself."
 -- Monster 5797
 #newmonster 5797
 #copystats 505
-#spr1 "Extra1 Faction/kirei.png"
+#spr1 "Extra2 Faction/kirei.png"
 #name "Mad Monk"
 #fixedname "Grigori Rasputin"
 #descr "Grigori Yefimovich Rasputin was a Russian mystic and faith healer. He is best known for having befriended the imperial family of Nicholas II, the last emperor of Russia, through whom he gained considerable influence in the final years of the Russian Empire. As an alter ego, he has been merged with the host's physical body."
@@ -6839,7 +7034,7 @@ In other words, she exists infinitely within the universe that is herself."
 -- Monster 5798
 #newmonster 5798
 #copystats 505
-#spr1 "Extra1 Faction/abby.png"
+#spr1 "Extra2 Faction/abby.png"
 #name "Key to the Gate"
 #fixedname "Abigail Williams"
 #descr "Abigail Williams was a Massachusetts colonist. Along with nine-year-old Betty Parris, Abigail was among the first of the children to accuse their neighbors of witchcraft in 1692 when she was 11 or 12 years old. These accusations eventually led to the Salem witch trials."
@@ -6875,7 +7070,7 @@ In other words, she exists infinitely within the universe that is herself."
 -- Monster 5799
 #newmonster 5799
 #copystats 505
-#spr1 "Extra1 Faction/dante.png"
+#spr1 "Extra2 Faction/dante.png"
 #name "Poet"
 #fixedname "Dante Alighieri"
 #descr "Dante Alighieri is a renowned poet, philosopher, writer, and politician from medieval Italy.
@@ -6908,7 +7103,7 @@ By delivering his masterful epic Divine Comedy, he had an enormous effect in Eur
 -- Monster 5800
 #newmonster 5800
 #copystats 505
-#spr1 "Extra1 Faction/draco.png"
+#spr1 "Extra2 Faction/draco.png"
 #name "Sodom's Beast"
 #fixedname "Draco"
 #descr "One of the horns of the sixth Beast, who was defeated by another Chaldea in a parallel world. A creature born of depravity. It is said to appear and devour the wickedness of cities that have prospered, reached their apex, and fallen to corruption. Its name: Sodom's Beast. It is the Beast said to have destroyed Babylon in the New Testament."
@@ -6921,7 +7116,7 @@ By delivering his masterful epic Divine Comedy, he had an enormous effect in Eur
 #banefireshield 8
 #deathfire 3
 #latehero 20
-#maxage 500
+#maxage 1000
 #clearmagic
 #magicskill 2 2
 #magicskill 5 3
@@ -7174,6 +7369,32 @@ Combined with the phantom shadow of the revolution, a vortex of magical energy s
 #end
 
 -- ============================================================
+-- FUTURE SITES - EXTRA II (nation overview: heroes & summons)
+-- Site IDs: 1883-1884
+-- ============================================================
+
+#newsite 1883
+#name "Extra II Heroes"
+#path 5
+#level 0
+#look -1
+#homecom 5797 -- Rasputin
+#homecom 5798 -- Abigail Williams
+#homecom 5799 -- Dante Alighieri
+#homecom 5800 -- Draco (Sodom's Beast)
+#end
+
+#newsite 1884
+#name "Extra II Summons"
+#path 5
+#level 0
+#look -1
+#homecom 5781 -- Archetype ORT (Self Manifestation)
+#homemon 5796 -- Bel Lahmu (Primordial Sea)
+#end
+
+
+-- ============================================================
 -- NATION DEFINITION
 -- ============================================================
 
@@ -7197,6 +7418,8 @@ Priests: Weak"
 
 #startsite "Independent Manifestation"
 #startsite "Existence Outside the Domain"
+#futuresite "Extra II Heroes"
+#futuresite "Extra II Summons"
 
 -- Fort Recruitment: Commanders
 #addreccom 5600
@@ -7216,5 +7439,5 @@ Priests: Weak"
 #hero1 5797
 #hero2 5798
 #hero3 5799
-#hero3 5800
+#hero4 5800
 #end
