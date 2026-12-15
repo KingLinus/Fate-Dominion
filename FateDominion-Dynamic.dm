@@ -49,7 +49,7 @@
 #name "Homunculus (Fate)"
 #size 3
 #descr "An artificially created magus constructed solely for academic study and research."
-#magicskill 4 1
+#custommagic 32640 100
 #noleader
 #gcost 60
 #hp 8
@@ -120,6 +120,16 @@
 #spiritsight
 #montag 5600
 #drawsize -40
+#end
+
+-- Monster 5605
+-- Sherlock Spheres
+#newmonster 5605
+#copystats 3164
+#spr1 "Generic/balls.png"
+#name "Sherlock Sphere"
+#descr "A mysterious sphere that helps Sherlock."
+#drawsize -70
 #end
 
 -- ============================================================
@@ -618,6 +628,7 @@ He served under King Arthur, but parted ways with the king after he fell in the 
 #clearspec
 #latehero 10
 #clearmagic
+#magicskill 2 1
 #magicskill 3 2
 #magicskill 7 3
 #maxage 500
@@ -2642,30 +2653,19 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 
 
 -- Monster 5683
--- Dragon Rider
+-- Wyvern Rider
 #newmonster 5683
 #copystats 346
 #spr1 "Rider Faction/Dobrynya.png"
-#name "Dragon Rider"
-#descr "A seasoned Rider who has forged a powerful bond with a young dragon. Fearless and highly mobile, they strike from the skies before swooping away from danger. Their mastery of astrology, air magic, and mounted combat allows them to devastate entire battlefields. Their bonds are so tight that neither will abandon the other on the battlefield."
+#unmountedspr1 "Rider Faction/Dobrynya2.png"
+#name "Wyvern Rider"
+#descr "A seasoned Rider who has forged a powerful bond with a young wyvern. Fearless and highly mobile, they strike from the skies before swooping away from danger. Their mastery of astrology, air magic, and mounted combat allows them to devastate entire battlefields. Their bonds are so tight that neither will abandon the other on the battlefield."
 #clearspec
-#flying
-#mountainsurvival
-#wastesurvival
-#goodleader
-#mountedhumanoid
-#hp 35
-#size 6
-#prot 12
-#mor 13
-#str 15
-#att 13
-#def 11
-#mapmove 20
+#skilledrider 5
+#mountmnr 5687
 #clearweapons
-#weapon 20
-#weapon 203
 #weapon 12
+#weapon 17
 #drawsize -45
 #end
 
@@ -3131,7 +3131,7 @@ Uridimmu's Saint Graph Designation is Rider."
 #descr "A summoning Reality Marble. The trump card of the King of Conquerors.
 People themselves are treasures. The achievements of the matchless brave warriors are by themselves the proof of a king.
 By continuously summoning the personal guard he led in his lifetime as individual Servants, he can annihilate the opponent with his overwhelming army."
-#details "Summons "
+#details "Summons random heroes for the battle."
 #school 0
 #researchlevel 7
 #path 0 1
@@ -3143,6 +3143,24 @@ By continuously summoning the personal guard he led in his lifetime as individua
 #range 1
 #fatiguecost 600
 #casttime 300
+#restricted "Rider Faction"
+#end
+
+#selectspell 2265
+#name "Ionioi Hetairoi (Ritual)"
+#descr "A summoning Reality Marble. The trump card of the King of Conquerors.
+People themselves are treasures. The achievements of the matchless brave warriors are by themselves the proof of a king.
+By continuously summoning the personal guard he led in his lifetime as individual Servants, he can annihilate the opponent with his overwhelming army."
+#details "Summons two random heroes"
+#school 0
+#researchlevel 7
+#path 0 1
+#pathlevel 0 3
+#onlymnr "King of Conquerors"
+#effect 10001
+#damage -13
+#nreff 2
+#fatiguecost 2000
 #restricted "Rider Faction"
 #end
 
@@ -3177,7 +3195,7 @@ Both Forts and Temples cost more due to the cost of building and maintaining a s
 #addreccom 5600
 #addreccom 5601
 #addreccom "Favourite Steed"
-#addreccom "Dragon Rider"
+#addreccom "Wyvern Rider"
 #addreccom "Holy Knight (Fate)"
 
 -- Fort Recruitment: Troops
@@ -3204,7 +3222,7 @@ Both Forts and Temples cost more due to the cost of building and maintaining a s
 
 #newweapon
 #name "Medea's Staff"
-#dmg 14
+#dmg 8
 #att 2
 #range 35
 #nratt 3
@@ -3227,6 +3245,18 @@ Both Forts and Temples cost more due to the cost of building and maintaining a s
 #secondaryeffect "Small Area Fire"
 #end
 
+#newweapon
+#name "Hecate's Staff"
+#dmg 9
+#att 2
+#range 35
+#nratt 3
+#ammo 1010
+#magic
+#beam
+#nostr
+#sound 31
+#end
 
 -- ============================================================
 -- MAGIC SITES
@@ -3237,7 +3267,7 @@ Both Forts and Temples cost more due to the cost of building and maintaining a s
 #name "Ryuudou Temple"
 #level 0
 #path 4
-#gems 4 2
+#gems 4 3
 #look -1
 #end
 
@@ -3245,9 +3275,7 @@ Both Forts and Temples cost more due to the cost of building and maintaining a s
 #name "Mount Enzou"
 #level 0
 #path 3
-#gems 3 1
-#gems 5 1
-#gems 6 1
+#gems 4 2
 #look 0
 #homecom "False Servant Caster"
 #homemon "Shadow Servant Caster"
@@ -3268,17 +3296,20 @@ Both Forts and Temples cost more due to the cost of building and maintaining a s
 #fixedname "Medea"
 #descr "The daughter of King Aeetes, holder of the Golden Fleece, she was taught Magecraft by the moon goddess Hecate.
 Taken from her country by the hero Jason, after a long, aimless journey, she was branded the Witch of Betrayal and left this world."
-#size 3
-#moremagic 1
-#forgebonus 20
 #clearmagic
-#magicskill 4 1
-#magicskill 5 1
-#magicskill 6 1
+#magicskill 4
+#magicskill 5
+#magicskill 6
+#clearspec
+#size 3
+#female
+#moremagic 1
+#fastcast 100
+#forgebonus 20
 #startdom 3
 #pathcost 20
 #homerealm 0
-#gcost 10000
+#gcost 10040
 
 -- Base Stats
 #hp 40
@@ -3302,8 +3333,11 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #name "Child of Prophecy"
 #fixedname "Artoria"
 #descr "Artoria Caster is a version of Artoria Pendragon who was the Child of Prophecy chosen by the Staff of Selection rather than the Sword of Selection. Her appearance is during the midway point in her journey of eventually arriving at Camelot."
+#clearspec
 #size 3
+#female
 #moremagic 1
+#researchbonus 15
 #clearmagic
 #magicskill 4 3
 #startdom 3
@@ -3326,31 +3360,38 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 
 -- Monster 5712
 #newmonster 5712
-#copystats 251
-#spr1 "Caster Faction/castoria.png"
-#name "Child of Prophecy"
-#fixedname "Artoria"
-#descr "Artoria Caster is a version of Artoria Pendragon who was the Child of Prophecy chosen by the Staff of Selection rather than the Sword of Selection. Her appearance is during the midway point in her journey of eventually arriving at Camelot."
+#copystats 2578
+#spr1 "Caster Faction/circe.png"
+#name "Queen of Witches"
+#fixedname "Circe"
+#descr "The famed witch of temptation and decadence from Greek myth.
+An eternal maiden, love and jealousy come easily for her.
+She lovingly pampers her target. And her treatment of her treasured ones is the sweetest, forbidden honey.
+Just be careful what you call her...assuming you wish to remain human..."
+#clearspec
 #size 3
+#inspiringres 2
+#female
+#flying
+#fastcast 100
 #moremagic 1
-#clearmagic
-#magicskill 4 3
 #startdom 3
 #pathcost 20
 #homerealm 0
 #gcost 10000
 
 -- Base Stats
-#hp 40
-#prot 0
+#hp 60 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 3
 #att 15
-#def 19
-#mr 18
-#str 20
-#mor 30
+#def 17 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 --mr none
+#str 10 --str e 10 str d 13 str c 17 str b 20 str a 23 
 
 #clearweapons
-#weapon "Chastiefold"
+#weapon "Hecate's Staff"
+#cleararmor
+#drawsize -50
 #end
 
 -- ============================================================
@@ -3376,15 +3417,18 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #name "Daemon"
 #descr "Demons are existences identified in the World of Magecraft as beings that exist within the Laws of Nature, but also distort the flow of such laws by the exercise of unnecessary powers. They are naturally attuned to various forms of magecraft."
 #clearspec
+#holy
 #flying
 #wastesurvival
 #goodmagicleader
+#goodundeadleader
 #slowrec
 #maxage 1000
 #clearmagic
 #magicskill 0 2
 #magicskill 4 2
-#custommagic 3200 10
+#magicskill 9 2
+#drawsize -15
 #end
 
 
@@ -3394,12 +3438,15 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #copystats 2138
 #name "Lion-Bodied Beast"
 #spr1 "Caster Faction/sphinx.png"
+#clearmagic
+#clearspec
 #holy
+#quadruped
+#flying
 #regeneration 20
-#slowrec
+#gcost 10210
+#rpcost 4
 #goodmagicleader
-#custommagic 18432 100
-#custommagic 18432 50
 #size 9
 #hp 93
 #str 21
@@ -3407,7 +3454,7 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #mapmove 26
 #descr "Sphinx are typically regarded as creatures with a man's face and a lion's body. They possess wings capable of flight. They are Phantasmal Species of the Divine Beast rank, said to potentially be more powerful than even Dragons and called creatures of near divinity. They are of such strength that even combat with Servants may leave them with relatively little damage depending on circumstances. Such damage is regenerated in the blink of an eye. The Sphinx's Saint Graph designation is Caster, which allowed the Caster Faction to summon them."
 #homerealm 0
-#drawsize -15
+#drawsize -25
 #end
 
 
@@ -3420,6 +3467,7 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #descr "Naga Casters are ancient serpent beings gifted with powerful mystical knowledge. Their mastery of sorcery allows them to command the battlefield from afar, weaving potent spells while their serpentine bodies protect them from those who dare approach."
 #holy
 #clearspec
+#naga
 #poisonres 10
 #unsurr 1
 #rpcost 6
@@ -3429,6 +3477,8 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #swampsurvival
 #swimming
 #spiritsight
+#maxage 450
+#drawsize -15
 #end
 
 
@@ -3440,14 +3490,15 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #descr "A distinguished magus of the Clock Tower, renowned for his exceptional talent and mastery of magecraft. Calm and dignified, he approaches every battle with meticulous preparation and absolute confidence. Though he possesses the bearing of an aristocrat, he is surprisingly courteous toward his peers. His knowledge of the arcane arts is said to rival the greatest scholars of his generation."
 #spr1 "Caster Faction/wodime.png"
 #clearspec
-#goodleader
-#goodmagicleader
+#okleader
+#okmagicleader
+#okundeadleader
 #allrange 1
 #clearmagic
 #magicskill 4 1
 #custommagic 32640 100
 #mor 13
-#drawsize -25
+#drawsize -50
 #pathcost 30
 #end
 
@@ -3463,17 +3514,25 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #def 14
 #prec 14
 #clearmagic
-#magicskill 4 2
-#custommagic 32640 200
-#custommagic 32640 200
+#magicskill 4 3
+#magicskill 9 1
+#custommagic 32640 100
+#custommagic 32640 100
+#custommagic 32640 100
 #clearspec
+#goodleader
+#goodmagicleader
+#goodundeadleader
+#slowrec
 #holy
-#rpcost 6
-#gcost 800
+#masterrit 1
+#maxage 500
+#gcost 10300
 #clearweapons
 #weapon 238
 #cleararmor
 #armor 230
+#drawsize -50
 #end
 
 
@@ -3491,6 +3550,7 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #descr "Spellbooks are enchanted tomes imbued with magical power and bound to the service of their masters."
 #clearspec
 #magicbeing
+#drawsize -50
 #end
 
 
@@ -3518,6 +3578,7 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #weapon 283
 #cleararmor
 #gcost 10005
+#drawsize -50
 #end
 
 
@@ -3529,6 +3590,7 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #name "Summoned Soldier"
 #descr "Summoned Soldiers are warriors conjured from magical essence and bound to serve their master. Though lacking the experience of seasoned veterans, they fight without hesitation, forming disciplined ranks wherever their summoner calls them to battle."
 #magicbeing
+#drawsize -15
 #end
 
 
@@ -3540,22 +3602,130 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #name "Shadow Servant Caster"
 #descr "A sacred Heroic Spirit vessel summoned from the dark Grail waters with terrifying physical stats."
 #holy
-#gcost 65
-#rcost 25
 #hp 26
 #att 10
-#def 14
-#mor 16
+#def 10
+#mor 12
 #str 10
 #ap 14
 #prec 14
+#startage 30
+#gcost 10075
 #clearweapons
 #weapon 131
 #weapon 7
 #cleararmor
 #armor 230
+#drawsize -50
 #end
 
+
+--Heroes
+-- Tamamo no Mae
+-- Monster 5713
+#newmonster 5713
+#copystats 3247
+#spr1 "Caster Faction/tamamo.png"
+#name "Fox Priestess"
+#fixedname "Tamamo no Mae"
+#descr "A shrine maiden who wanted nothing more but to be a good wife.
+She served Emperor Toba at the end of the Heian period and was known as the most beautiful woman of her day.
+Some say that she's actually the Nine-Tail Demon Fox in disguise.
+Well, a lot happened and she was chased from the palace, then gave herself up to humans."
+#clearspec
+#latehero 10
+#maxage 1000
+#glamour
+#forestsurvival
+#female
+
+-- Base Stats
+#hp 30 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 19 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 10 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#drawsize -70
+#end
+
+-- Merlin
+-- Monster 5714
+#newmonster 5714
+#copystats 505
+#spr1 "Caster Faction/merlin.png"
+#name "Magus of Flowers"
+#fixedname "Merlin"
+#descr "The vagabond of paradise. The court wizard, prophet, and adviser from the Legend of King Arthur. He would sometimes guide, sometimes cause trouble for, and sometimes aid King Arthur as he fought against his many enemies and overcame his many trials. He was a sage, but fundamentally not human. He was, in fact, a half-blood born of a human and an incubus.
+He is one of the strongest Casters, but he isn't very good at magecraft. Why? Because he gets tongue-tied when chanting spells, you see."
+#clearspec
+#stealthy 10
+#succubus 15
+#reinvigoration 1
+#glamour
+#truesight
+#latehero 20
+#maxage 500
+
+#clearmagic
+#magicskill 4 1
+#magicskill 6 5
+#magicskill 7 1
+
+
+-- Base Stats
+#hp 30 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 17 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 20 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon "Excalibur"
+#weapon 801
+#cleararmor
+#drawsize -70
+#end
+
+-- Aesc the Savior
+-- Monster 5715
+#newmonster 5715
+#copystats 505
+#spr1 "Caster Faction/aesc.png"
+#name "Savior"
+#fixedname "Aesc"
+#descr "A dream from her younger days. The story of the witch from the land of rain, who loved gentle and peaceful tales. Despite being a faerie, the girl devised numerous forms of self-taught magecraft. Despite being a queen, the girl loved adventuring through the prairies. The initial form of the savior who would come to meet many a fate, pushback, and betrayals."
+#clearspec
+#goodleader
+#goodmagicleader
+#researchbonus 15
+#latehero 10
+#female
+
+#maxage 500
+#older -200
+
+#clearmagic
+#magicskill 2 3
+#magicskill 4 3
+
+
+-- Base Stats
+#hp 50 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 19 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 --mr none
+#str 17 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon 422
+#weapon 238
+#cleararmor
+#drawsize -70
+#end
 
 
 -- ============================================================
@@ -3578,18 +3748,33 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 #end
 
 
--- Territory Creation
+-- Territory Creation A
 #selectspell 2281
 #copyspell "Power of the Spheres"
 #nextspell "Astral Shield"
-#name "Territory Creation"
+#name "Territory Creation A"
 #details "Magic bonus: +1 for all paths except blood and holy. Paralysis strength: 12 + astral mage level (reduced by weapon length, magic resistance negates)"
 #school 0
-#researchlevel 6
+#researchlevel 7
 #path 0 4
 #pathlevel 0 2
 #range 15
 #aoe 20
+#spec 4194304
+#restricted "Caster Faction"
+#end
+
+-- Territory Creation C
+#selectspell 2285
+#copyspell "Power of the Spheres"
+#nextspell "Astral Shield"
+#name "Territory Creation C"
+#details "Magic bonus: +1 for all paths except blood and holy. Paralysis strength: 12 + astral mage level (reduced by weapon length, magic resistance negates)"
+#school 0
+#researchlevel 4
+#path 0 4
+#pathlevel 0 1
+#aoe 1003
 #spec 4194304
 #restricted "Caster Faction"
 #end
@@ -3612,7 +3797,6 @@ A dagger that nullifies all effects created by Magecraft, regardless of whether 
 #onlymnr "Witch of Betrayal"
 #end
 
-
 -- Around Caliburn
 #selectspell 2283
 #copyspell "Will of the Fates"
@@ -3631,6 +3815,26 @@ Artoria's mindscape is unleashed upon the physical world by the Staff of Selecti
 #onlymnr "Child of Prophecy"
 #end
 
+-- Metabole Piglets
+#selectspell 2284
+#copyspell "Polymorph"
+#name "Metabole Piglets"
+#descr "Forbidden Banquet of Chaos.
+A summoning Reality Marble.
+Circe unleashes her beloved piglets to trample the boorish men she invited to her lavish feast. It is a terrifying, pleasurable, rowdy, and fairly gut-busting magical banquet! Those who taste of its sweet ecstasy would gladly let themselves become her pet pigs."
+#school 1
+#researchlevel 7
+#path 0 4
+#pathlevel 0 3
+#fatiguecost 400
+#casttime 300
+#aoe 1015
+#restricted "Caster Faction"
+#onlymnr "Queen of Witches"
+#end
+
+
+
 
 -- ============================================================
 -- NATION DEFINITION
@@ -3644,14 +3848,14 @@ Artoria's mindscape is unleashed upon the physical world by the Staff of Selecti
 #summary "Race: Humans and magical beings.
 Military: Weak, mostly casters and recruitable summons.
 Magic: Astral, with access to all paths except Blood.
-Priests: Weak."
+Priests: Standard."
 #color 0.45 0.10 0.65
 #secondarycolor 0.75 0.55 0.90
 #defdrain -1
 #cleargods
 #addgod "Witch of Betrayal"
-#cheapgod20 "Child of Prophecy"
 #addgod "Child of Prophecy"
+#addgod "Queen of Witches"
 
 -- Capital Magic Sites
 #startsite "Ryuudou Temple"
@@ -3670,6 +3874,11 @@ Priests: Weak."
 #addrecunit "Spellbook"
 #addrecunit "Shadow Summon"
 #addrecunit "Summoned Soldier"
+
+-- Heroes
+#hero1 5713
+#hero2 5714
+#hero3 5715
 
 #end
 
@@ -3717,6 +3926,42 @@ Priests: Weak."
 #flyspr 111 1
 #end
 
+#newitem
+#name "Azrael"
+#descr "This blade, held by the man who walks forever the border of the ghostly mountain abyss, adds an instant death attribute to all its attacks. It threatens even the strongest foes with the peril of instantaneous death. Can only be used by the First Hassan."
+#constlevel 7
+#mainpath 5
+#mainlevel 3
+#secondarypath 0
+#secondarylevel 2
+#spr "Assassin Faction/Azrael.png"
+#type 2
+#unique
+#restricteditem 14
+#nofind
+#weapon "Azrael"
+#restricted "Assassin Faction"
+#itemdrawsize -50
+#end
+
+#newweapon
+#name "Azrael"
+#dmg 6
+#att 1
+#def 1
+#len 1
+#slash
+#magic
+#secondaryeffect "Soul Slay"
+#end
+
+#newweapon
+#name "Shiki's Knife"
+#damage 2
+#att 1
+#pierce
+#secondaryeffect "Soul Slay"
+#end
 
 -- ============================================================
 -- MAGIC SITES
@@ -3727,9 +3972,8 @@ Priests: Weak."
 #name "Hashshashin Sect"
 #level 0
 #path 0
-#gems 0 1
+#gems 0 2
 #gems 1 1
-#gems 5 1
 #look -1
 #end
 
@@ -3738,10 +3982,9 @@ Priests: Weak."
 #level 0
 #path 0
 #gems 0 1
-#gems 1 1
+#gems 5 1
 #look 0
 #homecom "False Servant Assassin"
-#homemon "Soul Eater"
 #homemon "Shadow Servant Assassin"
 #end
 
@@ -3769,7 +4012,7 @@ Priests: Weak."
 #startdom 2
 #pathcost 60
 #homerealm 0
-#gcost 100
+#gcost 10000
 
 -- Base Stats
 #hp 30
@@ -3808,7 +4051,7 @@ Priests: Weak."
 #startdom 3
 #pathcost 60
 #homerealm 0
-#gcost 200
+#gcost 10000
 
 -- Base Stats
 #hp 50
@@ -3827,56 +4070,161 @@ Priests: Weak."
 #end
 
 
+-- Monster 5730
+-- King Hassan
+#newmonster 5730	
+#copystats 505
+#spr1 "Assassin Faction/king.png"
+#name "First Hassan"
+#fixedname "Old Man of the Mountain"
+#descr "An assassin in a skull mask.
+With the creation of the cult of assassins, the name "Old Man of the Mountain" became a hereditary title.
+He is said to have been the first Hassan-i Sabbah.
+But the other 18 Hassans and the other members of the cult don't know his true identity, nor is there any evidence that he actually existed."
+#clearspec
+#size 4
+#wastesurvival
+#unseen
+#stealthy 20
+#assassin
+#patience 2
+#blink
+#reform
+#userestricteditem 14
+#clearmagic
+#magicskill 0 1
+#magicskill 1 1
+#magicskill 5 1
+#startdom 3
+#pathcost 60
+#homerealm 0
+#gcost 10000
+
+
+-- Base Stats
+#hp 70 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 19 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 --mr none
+#str 20 --str e 10 str d 13 str c 17 str b 20 str a 23 
+#mor 30
+
+#clearweapons
+#weapon 8
+#cleararmor
+#armor 19
+#armor 21
+#drawsize -50
+#end
+
+
 -- ============================================================
 -- COMMANDERS
 -- Monster IDs: 5722-5724
 -- ============================================================
 
--- Monster 5722
--- Slaughter Hunter
-#newmonster 5722
-#copystats 3458
-#spr1 "Assassin Faction/Oprichniki.png"
-#name "Slaughter Hunter"
-#descr "Slaughter Hunters are the hidden enforcers of the Assassin Faction, tasked with silencing those who threaten the order. Trained to stalk their prey without mercy, they operate from the shadows as spies, manipulators, and executioners."
-#stealthy 20
-#spy
-#corruptor 13
-#assassin
-#holy
-#wastesurvival
-#magicskill 9 1
-#clearweapons
-#weapon 757
-#weapon "Pistol"
-#cleararmor
-#armor 202
-#armor 249
-#end
-
-
--- Monster 5723
--- Strange Arm
-#newmonster 5723
-#copystats 3472
-#spr1 "Assassin Faction/Gozul the Strong.png"
-#name "Strange Arm"
-#descr "A fearsome Hassan known for his monstrous strength and unnatural arm. A master of close-quarters combat and magic, he uses his strange limb to overpower and slaughter his victims with brutal efficiency. Due to their self-modification, they are closer to magical beings."
-#str 23
+-- Monster 5731
+-- Mata Hari
+#newmonster 5731
+#copystats 3460
+#spr1 "Assassin Faction/mata.png"
+#name "Spy (Fate)"
+#descr "The female spy that was active on the hidden side of the world. She does not conceal her presence, but masks her presence so no one will feel like she's an enemy."
 #clearspec
 #stealthy 20
 #spy
+#seduce 11
+#female
+#holy
+#gcost 10010
+#cleararmor
+#drawsize -70
+#end
+
+
+-- Monster 5725
+-- Zayed the Base
+#newmonster 5725
+#copystats 3462
+#spr1 "Assassin Faction/thebase.png"
+#name "Base"
+#descr "Every legend of the Hashashin begins with someone like the Base. He is not the swiftest blade nor the cruelest, and he has no secret art to boast of. He is simply the one who learned every lesson of the mountain and never forgot any of them."
+#clearspec
+#stealthy 20
 #assassin
 #patience 1
 #unseen
 #wastesurvival
-#goodleader
+#darkvision 50
+#okleader
+#goodundeadleader
+#older -50
+#maxage 100
+#clearmagic
+#magicskill 0 2
+#magicskill 5 1
+#clearweapon
+#weapon 1
+#drawsize -40
+#end
+
+
+-- Monster 5726
+-- Makule the Quick
+#newmonster 5726
+#copystats 3469
+#spr1 "Assassin Faction/thequick.png"
+#name "Quick"
+#descr "Among the Hashashin, speed is a form of mercy. The Quick crosses a crowded hall unseen and is gone before the first cry is raised. His mastery of air magic allows him to fly towards the enemy. Due to his self-modification, he is considered a magical being."
+#clearspec
+#stealthy 20
+#assassin
+#patience 1
+#unseen
+#wastesurvival
+#flying
+#stormimmune
+#darkvision 50
+#goodundeadleader
+#older -50
+#maxage 100
 #clearmagic
 #magicskill 0 1
 #magicskill 1 2
-#magicskill 7 1
+#cleararmor
+#armor 49
+#armor 249
+#drawsize -35
+#end
+
+
+-- Monster 5723
+-- Gozul the Strong
+#newmonster 5723
+#copystats 3472
+#spr1 "Assassin Faction/Gozul the Strong.png"
+#name "Strong"
+#descr "A fearsome Hassan known for his monstrous strength and unnatural arm. A master of close-quarters combat and magic, he uses his strange limb to overpower and slaughter his victims with brutal efficiency. Due to his self-modification, he is considered a magical being."
+#str 23
+#clearspec
+#stealthy 20
+#assassin
+#patience 1
+#unseen
+#wastesurvival
+#darkvision 50
+#goodundeadleader
+#older -50
+#maxage 100
+#clearmagic
+#magicskill 0 1
+#magicskill 1 1
+#magicskill 5 2
 #cleararmor
 #armor 158
+#armor 249
+#drawsize -30
 #end
 
 
@@ -3886,55 +4234,90 @@ Priests: Weak."
 #copystats 3465
 #spr1 "Assassin Faction/False_servantAs.png"
 #name "False Servant Assassin"
-#descr "An imperfectly summoned high-tier Servant possessing immense divine affinity over Fire, Air, Earth, and Glamour magic. Due to their self-modification, they are closer to magical beings."
+#descr "An imperfectly summoned high-tier Servant possessing immense divine affinity over Fire, Air, Death, Earth, and Glamour magic. Due to his self-modification, he is considered a magical being."
 #clearspec
 #holy
 #stealthy 20
 #patience 1
-#spy
 #assassin
 #unseen
 #wastesurvival
-#goodmagicleader
+#goodundeadleader
 #maxage 1000
+#darkvision 50
+#size 3
 #rpcost 6
+#clearmagic
+#magicskill 0 4
+#magicskill 1 2
+#magicskill 5 2
+#magicskill 9 1
+#custommagic 21504 100
+#custommagic 21632 10
 #cleararmor
 #armor 158
+#armor 249
+#drawsize -20
 #end
-
 
 -- ============================================================
 -- RECRUITABLE TROOPS
 -- Monster IDs: 5725-5729
 -- ============================================================
 
--- Monster 5725
--- Trainee Assassin
-#newmonster 5725
-#copystats 3455
-#spr1 "Assassin Faction/thebase.png"
-#name "Trainee Assassin"
-#descr "A basic assassin who has yet to earn the name of Hassan."
-#clearspec
-#stealthy 20
+-- Monster 5733
+-- Grim Crow
+#newmonster 5733
+#copystats 239
+#spr1 "Assassin Faction/crow.png"
+#name "Grim Crow"
+#descr "The Hashashin raise the Grim Crow in the high cliffs above the mountain fortress, where it learns to carry a message, mark a victim, and keep silent about both. Black as a shut window and patient as a vulture, it watches a target for days from a rooftop or a tree."
 #unseen
-#wastesurvival
-#mor 11
+#drawsize -70
 #end
 
 
--- Monster 5726
--- Assassin Warrior
-#newmonster 5726
-#copystats 3463
-#spr1 "Assassin Faction/thequick.png"
-#name "Assassin Warrior"
-#descr "Assassin Warriors are elite killers trained in the secret arts of the Assassin Faction. They strike from concealment with speed and precision, overwhelming their enemies before they can raise an alarm. To these warriors, battle is not a contest of strength, but an execution carried out with ruthless efficiency. Due to their self-modification, they are closer to magical beings."
+-- Monster 5722
+-- Slaughter Hunter
+#newmonster 5722
+#copystats 3458
+#spr1 "Assassin Faction/Oprichniki.png"
+#name "Slaughter Hunter"
+#descr "Slaughter Hunters are the hidden enforcers of the Assassin Faction, tasked with silencing those who threaten the order. Trained to stalk their prey without mercy, they operate from the shadows as manipulators, and executioners."
 #clearspec
-#spiritsight
-#stealthy 40
-#unseen
+#stealthy 20
 #wastesurvival
+#unseen
+#undead
+#darkvision 50
+#clearweapons
+#weapon 757
+#weapon "Pistol"
+#cleararmor
+#armor 202
+#armor 249
+#drawsize -40
+#end
+
+
+-- Monster 5732
+-- Atrocious Officer
+#newmonster 5732
+#copystats 3463
+#spr1 "Assassin Faction/torturer.png"
+#name "Torturer"
+#descr "In the mountain fortress of the Old Man, there is a chamber where no cry is ever heard. The Torturer works there. Patient and soft-spoken, they treats pain as a craft, and they wants their prisoners talking, not dead. A man questioned by the Order has no secret left, and the dagger that follows is only a formality."
+#clearspec
+#stealthy 20
+#unseen
+#undead
+#darkvision 50
+#clearweapon
+#weapon 623
+#cleararmor
+#armor 202
+#armor 249
+#drawsize -70
 #end
 
 
@@ -3953,10 +4336,12 @@ Priests: Weak."
 #undisciplined
 #skirmisher
 #unseen
+#wastesurvival
+#darkvision 50
 #clearweapons
 #weapon 823
 #weapon 269
-#drawsize -10
+#drawsize -40
 #end
 
 
@@ -3971,7 +4356,8 @@ Priests: Weak."
 #weapon 33
 #weapon 33
 #reclimit 1
-#gcost 0
+#gcost 10200
+#drawsize -30
 #end
 
 
@@ -3986,20 +4372,133 @@ Priests: Weak."
 #unseen
 #stealthy 40
 #wastesurvival
-#gcost 65
-#rcost 25
-#hp 26
-#att 16
-#def 16
+#gcost 10075
+#hp 21
+#prot 0
+#att 13
+#def 12
 #mor 16
-#str 20
+#str 13
 #ap 14
 #clearweapons
 #weapon 749
 #cleararmor
 #armor 158
+#armor 249
+#drawsize -20
 #end
 
+
+--Heroes
+-- Jing Ke
+-- Monster 5734
+#newmonster 5734
+#copystats 505
+#spr1 "Assassin Faction/jingke.png"
+#name "You Xia"
+#fixedname "Jing Ke"
+#descr "...Ten steps left, I'll make sure to kill you.
+Jing Ke was an assassin who plotted the death of the First Emperor of China, and was one step shy of accomplishing it.
+If she hadn't been stopped, she may have rewritten the entire history of China."
+#clearspec
+#stealthy 20
+#assassin
+#patience 1
+#haltheretic 3
+#maxage 500
+#female
+#clearmagic
+#magicskill 1 1
+#magicskill 5 1
+
+-- Base Stats
+#hp 30 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 20 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 13 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon 9
+#cleararmor
+#armor 158
+
+#drawsize -70
+#end
+
+
+-- Monster 5735
+#newmonster 5735
+#copystats 505
+#spr1 "Assassin Faction/charlotte.png"
+#name "Angel of Assassination"
+#fixedname "Charlotte Corday"
+#descr "Charlotte Corday was the woman who assassinated the prominent leader of the Jacobins, Jean-Paul Marat, during the French Revolution.
+Her lovely appearance, paired with the fact that she planned and executed the assassination both efficiently and all on her own, earned her the nickname the angel of assassination."
+#clearspec
+#stealthy 20
+#assassin
+#patience 5
+#lucky
+#maxage 500
+#female
+#clearmagic
+#magicskill 5 1
+#magicskill 9 1
+
+-- Base Stats
+#hp 30 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 17 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 10 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon 9
+#cleararmor
+
+#drawsize -70
+#end
+
+
+-- Monster 5736
+#newmonster 5736
+#copystats 505
+#spr1 "Assassin Faction/shiki.png"
+#name "Emptiness"
+#fixedname "Ryougi Shiki"
+#descr "A girl seen in the Irregular Singularity, Boundary Formula.
+Clad in a dress blending Japanese and Western style, she speaks in a masculine tone and never hesitates in her actions.
+All are considered to be significantly abnormal in a normal world.
+Because of her abnormal ability to see death, she has found herself involved in various bizarre incidents and has cut them all down.
+Though she's completely unaware of the fact, she herself has become an urban legend that roams at night."
+#clearspec
+#stealthy 20
+#assassin
+#patience 1
+#maxage 500
+#female
+#latehero 10
+#clearmagic
+#magicskill 4 2
+#magicskill 5 2
+
+-- Base Stats
+#hp 30 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 21 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 13 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon "Shiki's Knife"
+#cleararmor
+
+#drawsize -70
+#end
 
 -- ============================================================
 -- NATIONAL SPELLS
@@ -4080,6 +4579,20 @@ By crushing the fake image that resonates with the assassination target, he curs
 #onlymnr "Cursed Arm"
 #end
 
+-- Summon Soul Eater
+#selectspell 2304
+#name "Summon Soul Eater"
+#descr "The assassin summons a Soul Eater."
+#school 0
+#researchlevel 3
+#path 0 0
+#pathlevel 0 1
+#fatiguecost 500
+#effect 10001
+#damage 5727
+#nreff 1
+#restricted "Assassin Faction"
+#end
 
 -- ============================================================
 -- NATION DEFINITION
@@ -4092,13 +4605,14 @@ By crushing the fake image that resonates with the assassination target, he curs
 #descr "A Middle Age kingdom built around the summoning of Assassin-class Heroic Spirits. Its magi seek the Holy Grail and call upon Assassins to fight in their wars."
 #summary "Race: Humans, animals, and ghosts.
 Military: Invisible assassins, soul-draining monsters, and giant ghosts.
-Magic: Strong Fire, some Air, uncommon Earth and Astral.
+Magic: Strong Fire, some Air and Death, uncommon Earth and Glamour.
 Priests: Weak."
 #color 0.08 0.08 0.12
 #secondarycolor 0.45 0.05 0.12
 #cleargods
 #addgod "Nameless Samurai"
 #addgod "Cursed Arm"
+#addgod "First Hassan"
 
 -- Capital Magic Sites
 #startsite "Hashshashin Sect"
@@ -4107,14 +4621,19 @@ Priests: Weak."
 -- Fort Recruitment: Commanders
 #addreccom 5600
 #addreccom 5601
-#addreccom "Slaughter Hunter"
-#addreccom "Strange Arm"
+#addreccom "Spy (Fate)"
+#addreccom "Quick"
+#addreccom "Base"
+#addreccom "Strong"
+#addreccom "Emptiness"
+#addreccom "Angel of Assassination"
+#addreccom "You Xia"
 
 -- Fort Recruitment: Troops
-#addrecunit "Trainee Assassin"
-#addrecunit "Assassin Warrior"
+#addrecunit "Grim Crow"
+#addrecunit "Slaughter Hunter"
 #addrecunit "Massive Ghost"
-
+#addrecunit "Torturer"
 #end
 
 -- ============================================================
@@ -4219,21 +4738,19 @@ Priests: Weak."
 #name "Einzbern Residence"
 #level 0
 #path 8
-#gems 8 2
-#gems 2 1
+#gems 8 4
 #look -1
+#homecom "False Servant Berserker"
+#homemon "Shadow Servant Berserker"
 #end
 
 #newsite 1861
 #name "Mad Enhancement"
 #level 0
 #path 8
-#gems 8 2
-#gems 6 1
+#gems 8 4
 #look 0
-#homecom "False Servant Berserker"
 #homemon "Bull of King Minos"
-#homemon "Shadow Servant Berserker"
 #end
 
 
@@ -4262,13 +4779,14 @@ Priests: Weak."
 #noleader
 #researchbonus -10
 #heal
+#douse -1
 #clearmagic
 #magicskill 6 1
 #magicskill 8 2
 #startdom 6
 #pathcost 60
 #userestricteditem 13
-#gcost 380
+#gcost 10000
 
 -- Base Stats
 #hp 70
@@ -4293,8 +4811,8 @@ Priests: Weak."
 #name "Grand Berserker"
 #fixedname "Heracles Ichor"
 #descr "A demigod hero born from the union of Zeus, King of the Gods, and a human girl. A superhuman who took on challenges as a result of his feud with the goddess Hera, and was able to overcome them all. Now that he is in a Grand Servant container, his physical stats have become overwhelmingly strong."
-#size 9
 #clearspec
+#size 9
 #berserk 6
 #invulnerable 30
 #immortal
@@ -4307,6 +4825,7 @@ Priests: Weak."
 #divinebeing
 #fear 5
 #holy
+#douse -1
 #unique
 #userestricteditem 13
 #clearmagic
@@ -4323,6 +4842,7 @@ Priests: Weak."
 #clearweapons
 #weapon "Húbrin Anatropón Erinyes"
 #cleararmor
+#drawsize -50
 #end
 
 
@@ -4344,13 +4864,14 @@ Priests: Weak."
 #goodleader
 #goodmagicleader
 #goodundeadleader
+#douse -1
 #clearmagic
 #magicskill 2 1
 #magicskill 7 1
 #magicskill 8 1
 #startdom 3
 #pathcost 40
-#gcost 200
+#gcost 10000
 
 -- Base Stats
 #hp 30
@@ -4370,6 +4891,55 @@ Priests: Weak."
 #end
 
 
+-- Monster 5751
+-- Galatea
+#newmonster 5751	
+#copystats 1846
+#spr1 "Berserker Faction/galatea.png"
+#name "Pygmalion’s Statue"
+#fixedname "Galatea"
+#descr "Galatea is a central figure in the Greek myth of Pygmalion, the king of Cyprus and a master sculptor. Unmarried and dissatisfied with the women in his country, Pygmalion sculpted his own ideal woman from ivory and fell in love with his creation. He clothed the statue in finery and jewels, embraced it, and even kissed it as if it were his lover.
+
+In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodite, who either watched all of this as it unfolded or simply heard Pygmalion's prayers, granted his wish and breathed life into the sculpture. Transformed into a living human woman, the sculpture and Pygmalion married, and it is said she even bore him a child..."
+#clearspec
+#size 3
+#poisonres 25
+#pooramphibian
+#slashres
+#pierceres
+#magicbeing
+#inanimate
+#neednoteat
+#noheal
+#stonebeing
+#spiritsight
+#berserk 6
+#douse -1
+#clearmagic
+#magicskill 3 2
+#magicskill 8 1
+#startdom 3
+#pathcost 60
+#homerealm 0
+#gcost 10000
+
+
+-- Base Stats
+#hp 80 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 28
+#att 15
+#def 10 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 --mr none
+#str 23 --str e 10 str d 13 str c 17 str b 20 str a 23 
+#mor 30
+
+#clearweapons
+#weapon 429
+#cleararmor
+#drawsize -50
+#end
+
+
 -- ============================================================
 -- COMMANDERS
 -- Monster IDs: 5743-5745
@@ -4384,17 +4954,21 @@ Priests: Weak."
 #descr "A murderous Berserker who lives only for the thrill of the kill. Cutthroat abandons all concern for his own safety once battle begins, sacrificing defense for a terrifying surge of killing instinct. His bloodlust sharpens his attacks to a lethal edge, allowing him to tear through vulnerable commanders and elite warriors with astonishing speed."
 #clearmagic
 #magicskill 2 1
-#magicskill 6 1
+#magicskill 3 1
 #magicskill 8 1
-#custommagic 45312 100
-#rpcost 4
-#okleader
+#custommagic 36352 100
 #clearspec
-#berserk 1
+#okleader
+#okundeadleader
+#berserk 3
 #wastesurvival
+#pillagebonus 5
+#researchbonus -4
+#douse -1
 #cleararmor
 #armor 202
 #armor 249
+#drawsize -40
 #end
 
 
@@ -4412,6 +4986,12 @@ Priests: Weak."
 #goodleader
 #goodmagicleader
 #goodundeadleader
+#douse -1
+#gcost 9995
+#clearmagic
+#magicskill 8 1
+#magicskill 9 1
+#custommagic 19968 10
 #end
 
 
@@ -4421,20 +5001,25 @@ Priests: Weak."
 #copystats 505
 #spr1 "Berserker Faction/False_servantB.png"
 #name "False Servant Berserker"
-#descr "An imperfectly summoned high-tier Servant possessing immense divine affinity over Blood and Death."
+#descr "An imperfectly summoned high-tier Servant possessing immense divine affinity over Blood, and some skill in Water, and Earth."
 #holy
 #extralives 15
-#rpcost 6
+#slowrec
+#douse -3
 #clearmagic
-#magicskill 5 2
+#magicskill 2 1
+#magicskill 3 1
 #magicskill 8 3
+#magicskill 9 1
+#custommagic 52736 100
+#custommagic 52736 10
 #researchbonus -10
-#gcost 800
-#hp 35
-#att 13
-#def 13
-#mor 15
-#str 20
+#gcost 10110
+#hp 40
+#prot 0
+#att 15
+#def 14
+#mor 17
 #ambidextrous 2
 #berserk 2
 #clearweapons
@@ -4442,8 +5027,31 @@ Priests: Weak."
 #weapon 10
 #cleararmor
 #armor 184
+#drawsize -40
 #end
 
+-- Monster 5752
+#newmonster 5752
+#copystats 1276
+#spr1 "Berserker Faction/cursedoni.png"
+#name "Cursed Oni"
+#descr "Once a warrior, now a horned thing that remembers only the fight. The Cursed Oni carries a curse so old that its name has been forgotten, and it answers only to rage. Chains of broken oaths hang from his wrists, and he laughs when he is struck. Soldiers who stand near him learn to step back. Those who do not seldom have the chance to learn anything else."
+#clearspec
+#chaospower 1
+#pillagebonus 3
+#incunrest 2
+#researchbonus -4
+#douse -2
+#berserk 2
+#clearmagic
+#magicskill 8 2
+#custommagic 1536 100
+#clearweapons
+#weapon 165
+#cleararmor
+#armor 44
+#drawsize -60
+#end
 
 -- ============================================================
 -- RECRUITABLE TROOPS
@@ -4456,7 +5064,10 @@ Priests: Weak."
 #copystats 1020
 #spr1 "Berserker Faction/ghoul.png"
 #name "Ghoul (Fate)"
+#descr "Ghouls are what is left of men who died hungry and angry, and could not let go of either. They do not fight with skill or fear. They fight with a mad, howling frenzy, hurling themselves at the enemy until nothing is left to tear. Pain means nothing to them. Even a ghoul with a broken body will keep clawing at the living."
 #clearspec
+#undead
+#mor 50
 #poisonres 25
 #darkvision 50
 #corpseeater 2
@@ -4480,7 +5091,7 @@ Priests: Weak."
 #descr "Carved from ancient stone and animated by raw magical fury, these golems know neither fear nor restraint. Once unleashed, they charge relentlessly into battle, smashing anything in their path until nothing remains."
 #mapmove 16
 #clearspec
-#undisciplined
+#berserk 1
 #poisonres 25
 #slashres
 #pierceres
@@ -4488,12 +5099,10 @@ Priests: Weak."
 #neednoteat
 #noheal
 #stonebeing
-#gcost 80
-#rpcost 56
-#rcost 22
 #clearweapons
 #weapon 424
 #weapon 92
+#drawsize -15
 #end
 
 
@@ -4517,6 +5126,7 @@ Priests: Weak."
 #clearweapons
 #weapon 17
 #weapon 92
+#drawsize -40
 #end
 
 
@@ -4574,8 +5184,147 @@ Priests: Weak."
 #weapon 10
 #cleararmor
 #armor 293
+#drawsize -40
 #end
 
+-- Monster 5753
+-- Colossal Monster
+#newmonster 5753
+#copystats 1358
+#spr1 "Berserker Faction/monster.png"
+#name "Colossal Monster"
+#descr "No one remembers what the Colossal Monster was before the madness took it. It is taller than a doorway and broader than a wagon, and it moves with the slow certainty of a landslide. It does not think, it does not tire, and it does not stop. Walls are an inconvenience. Soldiers are a smaller one. Where it passes, the ground is left torn and the silence is complete."
+#clearspec
+#undisciplined
+#berserk 2
+#trample
+#gcost 270
+#rcost 55
+#clearweapons
+#weapon 29
+#drawsize -50
+#end
+
+-- Monster 5754
+-- Dead Soul
+#newmonster 5754
+#copystats 2352
+#spr1 "Berserker Faction/dead soul.png"
+#name "Dead Soul"
+#descr "The Dead Soul died long ago, but no one told the rage. Something still stands where a warrior fell, and it fights with the grim fury of a man who has nothing left to lose. It feels no pain, fears no wound and does not seem to know the battle is over. Those who cut it down are often surprised to see it rise again."
+#clearspec
+#undead
+#mor 50
+#undisciplined
+#berserk 1
+#pillagebonus 1
+#clearweapons
+#weapon 746
+#drawsize -70
+#end
+
+
+--Heroes
+-- Lancelot
+-- Monster 5755
+#newmonster 5755
+#copystats 505
+#spr1 "Berserker Faction/lancelot.png"
+#name "Knight of the Lake"
+#fixedname "Lancelot"
+#descr "The Knight of the Lake is said to have been the strongest of the Knights of the Round Table.
+As his adulterous romance with Queen Guinevere led Camelot to ruin, he is truly the symbol of the shadow that exists within the legend of King Arthur."
+#clearspec
+#ambidextrous 10
+#berserk 3
+#latehero 10
+#maxage 500
+#clearmagic
+#magicskill 2 1
+#magicskill 3 2
+#magicskill 8 2
+
+-- Base Stats
+#hp 65 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 21 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 23 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon "Holy Sword"
+#cleararmor
+#armor 201
+#armor 21
+
+#drawsize -70
+#end
+
+-- Vlad
+-- Monster 5756
+#newmonster 5756
+#copystats 3254
+#spr1 "Berserker Faction/vlad.png"
+#name "Dracula"
+#fixedname "Vlad III"
+#descr "Vlad III was the king of Romania, and a hero. He usually is summoned as a Lancer, but in this Holy Grail War he is a Berserker. An incarnation of the disaster that relentlessly uses the powers of the vampire."
+#berserk 6
+#reform 100
+#latehero 15
+#maxage 500
+
+-- Base Stats
+#hp 70 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 18 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 23 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon 4
+
+#drawsize -70
+#end
+
+-- cu alter
+-- Monster 5757
+#newmonster 5757
+#copystats 505
+#spr1 "Berserker Faction/cu.png"
+#name "Hound of Culann"
+#fixedname "Cú Chulainn (Alter)"
+#descr "The legendary warrior from the Ulster Cycle of Celtic Mythology.
+A member of the Red Branch Knights and the strongest warrior of Ulster, he made his name by using the spear techniques taught to him by Scáthach, the ruler of the Land of Shadows.
+Unlike his usual class, he has materialized as a Berserker.
+Some factor has caused his equipment to change, and his personality to be altered as well.
+His expression is cruel, his crimson spear has been mixed with black, and is overflowing with an ominous aura."
+#clearspec
+#airshield 80
+#reform 100
+#berserk 3
+#maxage 500
+#clearmagic
+#magicskill 1 1
+#magicskill 6 2
+
+-- Base Stats
+#hp 65 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 21 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 23 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon "Gáe Bolg"
+#weapon 483
+#cleararmor
+#armor 5
+
+#drawsize -70
+#end
 
 -- ============================================================
 -- NATIONAL SPELLS
@@ -4599,10 +5348,10 @@ Priests: Weak."
 #name "Summon Grand Berserker"
 #descr "The Grand Berserker is a warrior of unparalleled strength, forged in the image of the legendary Heracles but surpassing even that mighty hero. A living embodiment of monstrous power and rage, the Grand Berserker tears through armies with strength few mortals could hope to withstand."
 #school 6
-#researchlevel 8
+#researchlevel 1
 #path 0 8
 #pathlevel 0 5
-#fatiguecost 10000
+#fatiguecost 9600
 #effect 10021
 #damagemon "Grand Berserker"
 #restricted "Berserker Faction"
@@ -4661,6 +5410,24 @@ Priests: Weak."
 #onlymnr "Queen of the Fay"
 #end
 
+-- Pygmalion Chisel Out
+#selectspell 2325
+#name "Pygmalion Chisel Out"
+#descr "A materialization of the chisel, wielded by the extraordinary sculptor King Pygmalion, that demonstrated superhuman feats.
+Galatea the Servant, born of this chisel and wife of the king, possesses this as her Noble Phantasm.
+The ivory sculpture of the maiden he sculpted was already extremely lifelike. It was a product so extraordinary that all who beheld the sculpture believed it alive, the creator himself fell in love with it, and even a god deemed it worthy of the breath of life. It was this chisel that produced a sculpture that was beyond human wisdom.
+This Noble Phantasm is imbued with Aphrodite's blessing, and anything that gets carved out will begin to move, recreating the legend of Pygmalion. If the carving be a bird, it would fly into the sky; a snake would slither on the floor, its tongue moving about; a rose would bloom amidst a wreath of thorns. All of these objects become both a statue and a life form, just like Galatea."
+#school 6
+#researchlevel 5
+#path 0 8
+#pathlevel 0 3
+#fatiguecost 1200
+#effect 10001
+#damage 5474
+#nreff 510
+#restricted "Berserker Faction"
+#onlymnr "Pygmalion’s Statue"
+#end
 
 -- ============================================================
 -- NATION DEFINITION
@@ -4673,13 +5440,17 @@ Priests: Weak."
 #descr "A Middle Age kingdom built around the summoning of Berserker-class Heroic Spirits. Its magi and knights seek the Holy Grail and call upon legendary Berserkers to fight in their wars."
 #summary "Race: Humans, homunculi, and monstrous beings.
 Military: High damage warriors, regenerating monsters, powerful golems
-Magic: Strong Blood, some Death.
+Magic: Strong Blood, some water and earth, rare glamour and astral.
 Priests: Weak."
 #color 0.75 0.05 0.02
 #secondarycolor 0.20 0.02 0.02
 #cleargods
 #addgod "Immortal Great Hero"
 #addgod "Queen of the Fay"
+#addgod "Pygmalion’s Statue"
+#hero1 5755
+#hero2 5756
+#hero3 5757
 
 -- Capital Magic Sites
 #startsite "Einzbern Residence"
@@ -4690,11 +5461,21 @@ Priests: Weak."
 #addreccom 5601
 #addreccom "Wandering Killer"
 #addreccom "Einzbern Homunculus"
+#addreccom "Cursed Oni"
 
 -- Fort Recruitment: Troops
 #addrecunit "Ghoul (Fate)"
-#addrecunit "Golem (Fate)"
+#addrecunit "Colossal Monster"
 #addrecunit "Berserker Elite"
+#addrecunit "Dead Soul"
+
+--Heroes
+#hero1 5755
+#hero2 5756
+#hero3 5757
+
+#templegems 8
+#templecost 800
 
 #end
 
@@ -4794,6 +5575,15 @@ Priests: Weak."
 #homemon "Spartan Defender"
 #end
 
+#newsite 1873
+#name "Holy Church"
+#level 0
+#path 9
+#look -1
+#heal 20
+#homecom "Executor"
+#end
+
 -- ============================================================
 -- PRETENDER CHASSIS
 -- ============================================================
@@ -4814,7 +5604,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #immortal
 #dompower -1
 #clearmagic
-#magicskill 5 1
+#magicskill 6 1
 #magicskill 8 1
 #startdom 2
 #pathcost 60
@@ -4822,7 +5612,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #moreorder -1
 #incscale 0
 #godsite 1870
-#gcost 140
+#gcost 9980
 
 -- Base Stat Overrides
 #hp 30 --end e 30 end d 40 end c 50 end b 60 end a 70
@@ -4854,7 +5644,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #dompower 1
 #clearmagic
 #magicskill 0 1
-#magicskill 1 1
+#magicskill 6 1
 #magicskill 9 4
 #startdom 3
 #pathcost 60
@@ -4862,7 +5652,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #moreorder 1
 #decscale 0
 #godsite 1871
-#gcost 200
+#gcost 10000
 
 -- Base Stat Overrides
 #hp 60 --end e 30 end d 40 end c 50 end b 60 end a 70
@@ -4900,7 +5690,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #pathcost 40
 #homerealm 0
 #godsite 1872
-#gcost 180
+#gcost 10000
 
 -- Base Stat Overrides
 #hp 70 --end e 30 end d 40 end c 50 end b 60 end a 70
@@ -4931,6 +5721,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #name "Saintess"
 #descr "A devout holy woman revered for her unwavering faith and compassion. Saintesses serve the Ruler faction as spiritual leaders, tending to the faithful and guiding armies through prayer and divine inspiration. Though not trained primarily for combat, their presence on the battlefield brings courage to allies and the blessings of the divine to those under their protection."
 #holy
+#goodleader
 #goodmagicleader
 #magicskill 9 3
 #clearweapons
@@ -4938,6 +5729,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #cleararmor
 #armor 158
 #gcost 10000
+#drawsize -40
 #end
 
 
@@ -4950,15 +5742,12 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #dompower -2
 #slowrec
 #clearmagic
-#magicskill 3 3
-#magicskill 5 1
+#magicskill 3 1
 #magicskill 6 1
-#custommagic 13312 100
-#custommagic 13312 10
+#magicskill 8 3
 #homerealm 0
-#goodmagicleader
-#goodundeadleader
-#drawsize -25
+#gcost 10100
+#drawsize -40
 #end
 
 
@@ -4970,8 +5759,9 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #descr "Metatron is a high-ranking angel, said to have been the result of the transformation of Enoch, of the seventh generation after Adam."
 #size 3
 #dompower 2
-#rpcost 6
+#slowrec
 #gcost 10000
+#drawsize -40
 #end
 
 -- John Lackland
@@ -4982,36 +5772,49 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #descr "An Avenger-class pseudo Heroic Spirit embodying the resentment of kings hated by history, weak and treacherous kings who lost much of their lands and the respect of their people. Driven by bitterness toward those who condemned them and the legacy they could never escape, they returns as an embodiment of spite and grievance. Cunning and vindictive, they turns their failures into hatred, wielding their resentment as a weapon against those who would dare to stand above them."
 #size 3
 #clearspec
+#undead
 #dompower -1
 #poorleader
 #goodmagicleader
 #goodundeadleader
+#clearmagic
+#magicskill 6 1
+#magicskill 8 1
+#custommagic 40960 100
 #cleararmor
 #armor 15
 #armor 119
 #gcost 10000
+#drawsize -40
 #end
 
 -- Shirou
 #newmonster 5767
-#copystats 3961
+#copystats 222
 #spr1 "Extra1 Faction/shirou.png"
 #name "Executor"
 #descr "The Executors are the inquisitors of the Holy Church established by the 120 Cardinals that work under the Pope. They are not charged with the purpose of Devil exorcism, instead they are tasked with annihilating evil Spirits, Demons, magi, Dead Apostles, and other heretical beings. As such they are closer to professional killers rather than Priests. They are the Church's most powerful unit."
 #size 3
 #clearspec
 #holy
-#holycost 2
-#slowrec
 #dompower 1
+#stealthy 20
+#assassin
+#patience 1
+#inquisitor
 #maxage 200
 #older -150
+#clearmagic
+#magicskill 0 2
+#magicskill 6 1
+#magicskill 9 1
 #clearweapons
 #weapon "Black Keys"
 #weapon 527
 #cleararmor
 #armor 158
 #gcost 10000
+#drawsize -40
 #end
 
 -- Sherlock
@@ -5019,24 +5822,29 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #copystats 505
 #spr1 "Extra1 Faction/sherlock.png"
 #name "Great Detective"
-#descr "A legendary detective summoned through Chaldea's bonds, possessing a Saint Graph aligned with the Ruler class. With an unparalleled mind for deduction, he observes the battlefield as though it were the scene of a mystery, unraveling enemy tactics and exposing even the most carefully hidden truths. Though he carries no conventional allegiance, his connection to Chaldea allows him to answer the Shielders' call, standing as an impartial guardian and investigator amid the chaos of war."
+#descr "A legendary detective summoned through Chaldea's bonds, possessing a Saint Graph aligned with the Ruler class. With an unparalleled mind for deduction, he observes the battlefield as though it were the scene of a mystery, unraveling enemy tactics and exposing even the most carefully hidden truths. Though he carries no conventional allegiance, his connection to Chaldea allows him to answer the Shielders' call, standing as an impartial guardian and investigator amid the chaos of war.
+
+He summons 2 spheres that acts as communion slaves at the start of battle."
 #clearspec
 #size 3
 #spiritsight
 #combatcaster
 #goodmagicleader
 #slowrec
-#nobadevent 20
+#nobadevent 30
+#batstartsum2 "Sherlock Sphere"
 #clearmagic
 #magicskill 0 1
-#magicskill 3 1
+#magicskill 3 2
 #magicskill 4 1
 #magicskill 6 1
+#custommagic 11392 100
 #clearweapons
 #weapon 92
 #cleararmor
 #armor 158
-#gcost 10110
+#gcost 10000
+#drawsize -40
 #end
 
 -- ============================================================
@@ -5053,6 +5861,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #clearweapons
 #weapon 92
 #gcost 20
+#drawsize -40
 #end
 
 -- moss
@@ -5062,6 +5871,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #name "Calamity Spirit"
 #descr "An Avenger-class spirit born from the lingering hatred of the dead. Driven by resentment rather than honor or justice, it exists solely to punish those responsible for its suffering. Its presence feeds upon anger and despair, growing stronger as hatred spreads across the battlefield."
 #gcost 25
+#drawsize -40
 #end
 
 --dragon
@@ -5080,6 +5890,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #mr 10
 #reclimit 1
 #homerealm 0
+#drawsize -20
 #end
 
 -- lesser angel
@@ -5098,6 +5909,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #weapon 210
 #cleararmor
 #gcost 30
+#drawsize -20
 #end
 
 -- Medium Angel
@@ -5114,7 +5926,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #weapon 320
 #cleararmor
 #gcost 40
-#drawsize -25
+#drawsize -40
 #end
 
 -- Greater Angel
@@ -5148,7 +5960,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #weapon 320
 #weapon 215
 #cleararmor
-#drawsize -10
+#drawsize -20
 #end
 
 -- Sand Worm
@@ -5163,6 +5975,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #coldblood
 #blind
 #gcost 50
+#drawsize -10
 #end
 
 -- Leonidas
@@ -5181,8 +5994,121 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #armor 237
 #armor 238
 #armor 239
+#drawsize -40
 #end
 
+--Heroes
+-- Edmond Dantes
+-- Monster 5777
+#newmonster 5777
+#copystats 505
+#spr1 "Extra1 Faction/dantes.png"
+#name "Count of Monte Cristo"
+#fixedname "Edmond Dantes"
+#descr "The world's most well known seeker of vengeance.
+Known as The Count of Monte Cristo.
+Entrapped by a cruel plot and convicted of a crime he didn't commit, he was sent to the nightmarish Château d'If. His iron will kept him from falling into despair, and with the treasure of Monte Cristo island in hand he returned to Paris.
+There he exacted a terrible revenge upon the city's most influential people who had betrayed him to become so."
+#clearspec
+#bloodvengeance 1
+#fear 5
+#latehero 10
+#maxage 500
+#clearmagic
+#magicskill 0 2
+#magicskill 6 1
+#magicskill 8 2
+
+-- Base Stats
+#hp 75 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 18 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 20 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon 29
+#weapon 369
+#cleararmor
+
+#drawsize -70
+#end
+
+-- Qin Shi Huang
+-- Monster 5778
+#newmonster 5778
+#copystats 505
+#spr1 "Extra1 Faction/qinShiHuang.png"
+#name "First Emperor"
+#fixedname "Ying Zheng"
+#descr "Yíng Zhèng, otherwise known as Qin Shi Huang. The first emperor of China, who unified the nation in 221 BC. This True Body is Qin Shi Huang of the Chinese Lostbelt.
+
+Wielding absolute authority through a completely centralized government, the emperor was dedicated to domestic rule and technological development, all while pursuing the way of the sage in an attempt to continuously extend the emperor's own natural lifespan. The Zhēnrén form is the final outcome of those experiments."
+#clearspec
+#domimmortal
+#castledef 50
+#siegebonus 50
+#incunrest -20
+#incprovdef 2
+#mason
+#inspirational 1
+#expertleader
+#expertmagicleader
+#latehero 20
+#maxage 500
+#clearmagic
+#magicskill 0 1
+#magicskill 3 2
+#magicskill 4 1
+#magicskill 9 2
+
+-- Base Stats
+#hp 65 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 15
+#att 15
+#def 19 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 21 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon 92
+#cleararmor
+
+#drawsize -70
+#end
+
+-- Archetype: Earth
+-- Monster 5779
+#newmonster 5779
+#copystats 862
+#spr1 "Extra1 Faction/arc.png"
+#name "Princess of the True Ancestors"
+#fixedname "Arcueid Brunestud"
+#descr "In the world of magecraft, she is a form of life known as an Ultimate One. At times, she has been a terrifying overlord of all vampires, at times a vampire herself bounding about like a rabbit on the moon, and at times a sheltered princess who slipped in unannounced!"
+#clearspec
+#latehero 30
+#dompower 3
+#maxage 500
+#clearmagic
+#magicskill 3 3
+#magicskill 6 3
+#magicskill 8 3
+
+-- Base Stats
+#hp 60 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 15
+#att 15
+#def 19 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 20 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon 63
+#cleararmor
+
+#drawsize -60
+#end
 
 -- ============================================================
 -- New Spells
@@ -5198,7 +6124,7 @@ A pseudograph copy of the Avesta, the Zoroastrian scripture.
 A primitive curse that returns wounds suffered by its wielder to their opponent. Can be resisted by magic resist."
 #school 1
 #researchlevel 8
-#path 0 5
+#path 0 8
 #pathlevel 0 2
 #fatiguecost 500
 #aoe 10
@@ -5258,16 +6184,16 @@ Its strength is proportional to the user's heart. As long as the heart does not 
 #name "Extra I Faction"
 #epithet "Kingdom of Extra I Class"
 #era 2
-#descr "A Middle Age kingdom built around the summoning of Extra I class Heroic Spirits. Its magi seek the Holy Grail and call upon Shielders, Rulers, and Avengers to fight in their wars. While none of the heroic spirits in these classes desire the grail themselves, they are aligned in wanting to stop other factions from obtaining it. Gains access to different units and commanders depending on pretender pick."
+#descr "A Middle Age kingdom built around the summoning of Extra I class Heroic Spirits. Its magi seek the Holy Grail and call upon Shielders, Rulers, and Avengers to fight in their wars. While none of the heroic spirits in these classes desire the grail themselves, they are aligned in wanting to stop other factions from obtaining it. Gains access to different units and commanders depending on pretender pick. All pretenders have access to some Nature, Fire, Earth, and Blood."
 #summary "Ruler Pretender:
 Race & Military: Humans, Giant Angels.
-Magic: Strong Fire, some Air, and Death.
+Magic: Strong Fire
 Avenger Pretender:
 Race & Military: Humans, Monsters, Dragons.
-Magic: Strong Earth, some Fire, Air, Nature, and Death.
+Magic: Strong Blood
 Shielder Pretender:
 Race & Military: Humans, Monsters, Angels.
-Magic: Some Fire, Earth, Astral and Nature.
+Magic: Strong Earth and some Astral
 Priests: Strong"
 #color 0.75 0.10 0.45
 #secondarycolor 0.95 0.65 0.80
@@ -5277,6 +6203,7 @@ Priests: Strong"
 #addgod "Shielder Paladin"
 
 -- Capital Magic Sites
+#startsite "Holy Church"
 #futuresite "Oblivion Correction"
 #futuresite "Ruler's Authority"
 #futuresite "Self-Field Defense"
@@ -5286,8 +6213,6 @@ Priests: Strong"
 #addreccom 5601
 #addreccom "Saintess"
 #addreccom "Landless King"
-#addreccom "Executor"
-
 
 -- Fort Recruitment: Troops
 #addrecunit "Shielder"
@@ -5295,7 +6220,13 @@ Priests: Strong"
 #addrecunit "Arkhe"
 #addrecunit "Forsaken Sands Worm"
 #addrecunit "Kyriotes"
+
+--Heroes
+#hero1 5777
+#hero2 5778
+#hero3 5779
 #end
+
 
 -- ============================================================
 -- FATE DOMINION - Extra II FACTION
@@ -5328,8 +6259,6 @@ Priests: Strong"
 #secondaryeffect "False Fire Burst"
 #end
 
-
-
 -- ============================================================
 -- MAGIC SITES
 -- ============================================================
@@ -5338,8 +6267,8 @@ Priests: Strong"
 #name "Independent Manifestation"
 #level 0
 #path 6
-#gems 6 2 -- 2 Nature Gem
-#gems 7 1 -- 1 Glamore Gem
+#gems 5 2 -- 1 Death Gem
+#gems 7 1 -- 1 Glamour Gem
 #look -1
 #homemon "Nurarihyon"
 #homemon "Bel Lahmu"
@@ -5350,9 +6279,10 @@ Priests: Strong"
 #name "Existence Outside the Domain"
 #level 0
 #path 4
-#gems 4 2 -- 1 Astral Gem
+#gems 2 1 -- 1 Water Gem
+#gems 4 1 -- 1 Astral Gem
 #look 0
-#homecom "Faerie King"
+#homecom "Faerie"
 #end
 
 #newsite 1882
@@ -5380,13 +6310,14 @@ Tiamat created a clone of herself, chosing to reset her own development and send
 #immortal
 #older -20
 #clearmagic
-#magicskill 3 1
-#magicskill 6 2
+#magicskill 2 1
+#magicskill 5 1
+#magicskill 8 1
 #startdom 4
 #pathcost 60
 #homerealm 0
 #decscale 3
-#gcost 200
+#gcost 10000
 
 -- Base Stat Overrides
 #hp 50 --end e 30 end d 40 end c 50 end b 60 end a 70
@@ -5429,9 +6360,9 @@ It was known as a being that killed all who approached it instantly, no magus st
 #deadhp 1
 #maxdeadhp 150
 #clearmagic
-#magicskill 0 3
 #magicskill 4 3
 #magicskill 5 3
+#magicskill 7 3
 #magicskill 8 3
 
 -- Base Stat Overrides
@@ -5482,19 +6413,18 @@ It was known as a being that killed all who approached it instantly, no magus st
 #unsurr 5
 #unteleportable
 #clearmagic
-#magicskill 0 1
 #magicskill 4 1
 #magicskill 5 1
+#magicskill 7 1
 #magicskill 8 1
 #startdom 1
 #pathcost 60
+#gcost 10000
 #homerealm 0
-
 
 -- Base Stat Overrides
 #att 10
 #str 33 --str e 10 str d 13 str c 17 str b 20 str a 23 
-
 
 -- Weapons
 #clearweapons
@@ -5526,12 +6456,12 @@ His flames are phantoms, illusions which attack the mind. Their effectiveness is
 #chaospower 2
 #moreorder -1
 #clearmagic
-#magicskill 0 1
+#magicskill 4 1
 #magicskill 7 2
 #startdom 2
 #pathcost 40
 #homerealm 0
-#gcost 10000
+#gcost 9980
 
 -- Base Stat Overrides
 #hp 50 --end e 30 end d 40 end c 50 end b 60 end a 70
@@ -5569,12 +6499,12 @@ Such is the bestial nature of Goetia."
 #combatcaster
 #clearmagic
 #magicskill 0 1
-#magicskill 4 1
+#magicskill 5 1
 #magicskill 8 1
 #startdom 3
 #pathcost 40
 #homerealm 0
-#gcost 200
+#gcost 10000
 
 -- Base Stat Overrides
 #hp 60 --end e 30 end d 40 end c 50 end b 60 end a 70
@@ -5607,7 +6537,7 @@ Such is the bestial nature of Goetia."
 #goodmagicleader
 #clearmagic
 #magicskill 2 1
-#magicskill 4 1
+#magicskill 5 1
 #magicskill 9 1
 #clearweapons
 #weapon 92
@@ -5615,6 +6545,7 @@ Such is the bestial nature of Goetia."
 #armor 14
 #armor 21
 #gcost 10000
+#drawsize -40
 #end
 
 
@@ -5637,9 +6568,10 @@ Such is the bestial nature of Goetia."
 #spiritsight
 #goodmagicleader
 #clearmagic
-#magicskill 6 1
-#custommagic 6144 100
-#gcost 10000
+#magicskill 4 1
+#custommagic 4608 100
+#gcost 10100
+#drawsize -20
 #end
 
 
@@ -5647,10 +6579,8 @@ Such is the bestial nature of Goetia."
 #newmonster 5787
 #copystats 627
 #spr1 "Extra2 Faction/Oberon.png"
-#name "Faerie King"
-#descr "A mysterious king of the forest of fairies who could use magic which granted all types of wishes. Or so he says...
-
-My True Name? Let me think...Faerie King is nice, but the more names I have, the more convenient it is for me. Winter Prince, or maybe Robin Goodfellow... There's a lot of them, you know. - Faerie King"
+#name "Faerie"
+#descr "A mysterious fairy who could use magic which granted all types of wishes. Or so he says..."
 #clearspec
 #poisonres 5
 #ironvul 1
@@ -5662,8 +6592,12 @@ My True Name? Let me think...Faerie King is nice, but the more names I have, the
 #forestsurvival
 #chaospower 1
 #size 3
-#rpcost 6
-#gcost 10000
+#clearmagic
+#magicskill 5 1
+#magicskill 7 1
+#custommagic 55808 100
+#gcost 10060
+#drawsize -40
 #end
 
 -- Kama
@@ -5678,7 +6612,13 @@ She has an Authority that is able to specifically target the greed (lust) of eac
 In other words, she exists infinitely within the universe that is herself."
 #seduce 15
 #float
-#gcost 10000
+#clearmagic
+#magicskill 2 2
+#magicskill 7 1
+#magicskill 5 3
+#custommagic 23040 100
+#gcost 10060
+#drawsize -10
 #end
 
 
@@ -5700,6 +6640,7 @@ In other words, she exists infinitely within the universe that is herself."
 #armor 159
 #armor 119
 #gcost 20
+#drawsize -40
 #end
 
 -- mask
@@ -5729,6 +6670,7 @@ In other words, she exists infinitely within the universe that is herself."
 #weapon 63
 #weapon 599
 #cleararmor
+#drawsize -40
 #end
 
 --Tree Seed
@@ -5750,6 +6692,7 @@ In other words, she exists infinitely within the universe that is herself."
 #weapon 753
 #weapon 71
 #gcost 10
+#drawsize -40
 #end
 
 -- star
@@ -5772,6 +6715,7 @@ In other words, she exists infinitely within the universe that is herself."
 #spiritform
 #magicbeing
 #gcost 10
+#drawsize -40
 #end
 
 -- Ash-Clad human
@@ -5787,6 +6731,7 @@ In other words, she exists infinitely within the universe that is herself."
 #secondshape 5794
 #clearweapons
 #weapon 377
+#drawsize -40
 #end
 
 -- Ash-Clad beast
@@ -5802,6 +6747,7 @@ In other words, she exists infinitely within the universe that is herself."
 #heat 3
 #chaospower 1
 #firstshape 5793
+#drawsize -40
 #end
 
 -- Nurarihyon
@@ -5821,7 +6767,7 @@ In other words, she exists infinitely within the universe that is herself."
 #weapon 231
 #weapon 584
 #cleararmor
-#drawsize -20
+#drawsize -40
 #end
 
 -- Bel Lahmu
@@ -5849,8 +6795,152 @@ In other words, she exists infinitely within the universe that is herself."
 #weapon 753
 #cleararmor
 #gcost 58
+#drawsize -20
 #end
 
+--Heroes
+-- Rasputin
+-- Monster 5797
+#newmonster 5797
+#copystats 505
+#spr1 "Extra1 Faction/kirei.png"
+#name "Mad Monk"
+#fixedname "Grigori Rasputin"
+#descr "Grigori Yefimovich Rasputin was a Russian mystic and faith healer. He is best known for having befriended the imperial family of Nicholas II, the last emperor of Russia, through whom he gained considerable influence in the final years of the Russian Empire. As an alter ego, he has been merged with the host's physical body."
+#clearspec
+#holy
+#poisonres 25
+#healer 20
+#reform 80
+#maxage 500
+#clearmagic
+#magicskill 9 3
+
+-- Base Stats
+#hp 50 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 19 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 20 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon "Black Keys"
+#weapon 527
+#cleararmor
+#armor 158
+
+#drawsize -70
+#end
+
+-- Abigail Williams
+-- Monster 5798
+#newmonster 5798
+#copystats 505
+#spr1 "Extra1 Faction/abby.png"
+#name "Key to the Gate"
+#fixedname "Abigail Williams"
+#descr "Abigail Williams was a Massachusetts colonist. Along with nine-year-old Betty Parris, Abigail was among the first of the children to accuse their neighbors of witchcraft in 1692 when she was 11 or 12 years old. These accusations eventually led to the Salem witch trials."
+#clearspec
+#voidsanity 20
+#spiritsight
+#makemonsters5 756
+#maxage 500
+#latehero 10
+#clearmagic
+#magicskill 4 4
+#magicskill 7 1
+
+-- Base Stats
+#hp 70 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 18 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 20 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon 85
+#weapon 85
+#weapon 86
+#weapon 86
+#cleararmor
+
+#drawsize -70
+#end
+
+-- Dante Alighieri
+-- Monster 5799
+#newmonster 5799
+#copystats 505
+#spr1 "Extra1 Faction/dante.png"
+#name "Poet"
+#fixedname "Dante Alighieri"
+#descr "Dante Alighieri is a renowned poet, philosopher, writer, and politician from medieval Italy.
+By delivering his masterful epic Divine Comedy, he had an enormous effect in European literature and laid the foundation for the Renaissance."
+#clearspec
+#holy
+#reanimpriest
+#maxage 500
+#clearmagic
+#magicskill 4 2
+#magicskill 5 3
+#magicskill 9 2
+
+-- Base Stats
+#hp 65 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 0
+#att 15
+#def 18 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 13 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon 310
+#cleararmor
+
+#drawsize -70
+#end
+
+-- Draco
+-- Monster 5800
+#newmonster 5800
+#copystats 505
+#spr1 "Extra1 Faction/draco.png"
+#name "Sodom's Beast"
+#fixedname "Draco"
+#descr "One of the horns of the sixth Beast, who was defeated by another Chaldea in a parallel world. A creature born of depravity. It is said to appear and devour the wickedness of cities that have prospered, reached their apex, and fallen to corruption. Its name: Sodom's Beast. It is the Beast said to have destroyed Babylon in the New Testament."
+#clearspec
+#fireres 25
+#stealthy 20
+#corruptor 15
+#fear 5
+#heat 8
+#banefireshield 8
+#deathfire 3
+#latehero 20
+#maxage 500
+#clearmagic
+#magicskill 2 2
+#magicskill 5 3
+#magicskill 7 2
+#magicskill 8 1
+
+-- Base Stats
+#hp 65 --end e 30 end d 40 end c 50 end b 60 end a 70
+#prot 8
+#att 15
+#def 20 --agi e agi d 17 agi c 18 agi b 19 agi a 20
+#mr 13 
+#str 20 --str e 10 str d 13 str c 17 str b 20 str a 23 
+
+#clearweapons
+#weapon 49
+#cleararmor
+#armor 18
+
+#drawsize -70
+#end
 
 -- ============================================================
 -- New Spells
@@ -5885,7 +6975,7 @@ In other words, she exists infinitely within the universe that is herself."
 #details "Adds a site to the current province that allows for the recruitment of Bel Lahmus"
 #school 5
 #researchlevel 5
-#path 0 6
+#path 0 2
 #pathlevel 0 2
 #onlymnr "Alter Ego of Tiamat"
 #fatiguecost 1000
@@ -5931,7 +7021,7 @@ Combined with the phantom shadow of the revolution, a vortex of magical energy s
 #details "Permanently increase worldwide turmoil. Worldwide Unrest +10 every turn."
 #school 5
 #researchlevel 5
-#path 0 5
+#path 0 7
 #pathlevel 0 5
 #fatiguecost 7000
 
@@ -6022,7 +7112,7 @@ Combined with the phantom shadow of the revolution, a vortex of magical energy s
 #msg "Ars Almadel Salomonis has converted human history into astral pearls!"
 #req_myench 203
 #req_permonth 1
-#force4d6vis 4
+#force6d6vis 5
 #end
 
 
@@ -6030,11 +7120,11 @@ Combined with the phantom shadow of the revolution, a vortex of magical energy s
 #selectspell 2363
 #name "Ars Almadel Salomonis"
 #descr "The Third Noble Phantasm. Original Sin I. The bands of light that foretell the end of humanity. It is a conversion of human history into heat energy, and by gathering up billions of these bands of light and then accelerating and converging them."
-#details "5 random hostile provinces: Heat Scale +1, Death Scale +1, Population -10%. An additional 35% chance of a hostile province: Heat Scale +3, Death Scale +3, Population -50%. Gain 4d6 astral gems."
+#details "5 random hostile provinces: Heat Scale +1, Death Scale +1, Population -10%. An additional 35% chance of a hostile province: Heat Scale +3, Death Scale +3, Population -50%. Gain 6d6 death gems."
 #portent "Bands of light are gathering in the sky. ##godname## has begun to burn away the history of mankind."
 #school 5
 #researchlevel 7
-#path 0 4
+#path 0 5
 #pathlevel 0 4
 #path 1 8
 #pathlevel 1 3
@@ -6091,16 +7181,14 @@ Combined with the phantom shadow of the revolution, a vortex of magical energy s
 #era 2
 #descr "A Middle Age kingdom built around the summoning of Extra II class Heroic Spirits. Its magi seek the Holy Grail and call upon Alter Egos, Foreigners, Pretenders, and Beasts to fight in their wars. Alter Egos are shards of a greater soul, split off and given purpose of their own. Foreigners are strangers from beyond the world, drawn here by rites that were never meant to reach so far. Pretenders wear borrowed names and false divinity, and Beasts are calamities given a shape, born from the sins of mankind. None of them are heroes, and few care who rules the kingdom. Some crave the Grail's wish. Others simply refuse to let any rival hold it. The magi bind them all by contract, knowing the bargain is only as strong as the spirits' patience."
 #summary "Race & Military: Spirits, humans, and monsters. Colossal Pretender spirits can be recruited one at a time, and Bel Lahmu can be raised at the Primordial Sea.
-Magic: Strong Nature, Glamour and Air, with Astral, Earth, Death and Water available.
+Magic: Strong Death, Some Glamour and Water, with Astral and Blood available.
 Priests: Weak"
 #color 0.10 0.45 0.20
 #secondarycolor 0.55 0.85 0.35
 #cleargods
 #addgod "Alter Ego of Tiamat"
 #addgod "Type Oort Cloud"
-#cheapgod40 "Type Oort Cloud"
 #addgod "Quack of Quacks"
-#cheapgod40 "Quack of Quacks"
 #addgod "Beast of Pity"
 
 -- Capital Magic Sites
@@ -6116,11 +7204,15 @@ Priests: Weak"
 
 
 -- Fort Recruitment: Troops
-
 #addrecunit "Onmyouji"
 #addrecunit "Mask of Calavera"
 #addrecunit "Cosmic Tree Seed"
 #addrecunit "Shiny Star"
 #addrecunit "Ash-Clad"
 
+--Heroes
+#hero1 5797
+#hero2 5798
+#hero3 5799
+#hero3 5800
 #end
