@@ -4625,15 +4625,17 @@ Priests: Weak."
 #addreccom "Quick"
 #addreccom "Base"
 #addreccom "Strong"
-#addreccom "Emptiness"
-#addreccom "Angel of Assassination"
-#addreccom "You Xia"
 
 -- Fort Recruitment: Troops
 #addrecunit "Grim Crow"
 #addrecunit "Slaughter Hunter"
 #addrecunit "Massive Ghost"
 #addrecunit "Torturer"
+
+--Heroes
+#hero1 5736
+#hero2 5737
+#hero3 5738
 #end
 
 -- ============================================================
