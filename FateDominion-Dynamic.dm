@@ -36,7 +36,7 @@
 #stealthy 40
 #scout
 #noleader
-#gcost 40
+#gcost 10000
 #ap 16
 #end
 
@@ -51,7 +51,7 @@
 #descr "An artificially created magus constructed solely for academic study and research."
 #custommagic 32640 100
 #noleader
-#gcost 60
+#gcost 10000
 #hp 8
 #prot 0
 #drawsize -50
@@ -396,7 +396,7 @@
 #magicskill 9 1
 #custommagic 13440 100
 #custommagic 13440 10
-#gcost 10110
+#gcost 10010
 #maxage 500
 #hp 40
 #prot 0
@@ -427,7 +427,7 @@
 #magicskill 3 2
 #custommagic 12288 100
 #hp 15
-#gcost 10100
+#gcost 10000
 #montag 5601
 #drawsize -40
 #end
@@ -492,7 +492,7 @@
 #descr "Heavily armored shock troops wielding massive two-handed blades to break enemy formations."
 #clearspec
 #gcost 10030
-#size 5
+#size 4
 #prot 0
 #att 15
 #def 12
@@ -502,7 +502,7 @@
 #armor 9
 #armor 20
 #montag 5601
-#drawsize -20
+#drawsize -25
 #end
 
 
@@ -563,7 +563,7 @@
 #name "Deathknight"
 #descr "A knight of the dead who rides at the head of the host, bound to the Grail and to her sword. Death took her once, and the rites of the magi called her back with nothing left but duty and the cold edge of her blade. She fears nothing, tires of nothing, and feels nothing, and she leads her troops with a dreadful certainty that has not broken in a thousand battles."
 #gcost 10030
-#size 4
+#size 5
 #hp 30
 #str 15
 #prot 0
@@ -578,7 +578,7 @@
 #armor 21
 #armor 3
 #montag 5601
-#drawsize -10
+#drawsize -5
 #end
 
 -- Heroes
@@ -1165,7 +1165,7 @@ Each may be from different ages, but all were students of Chiron."
 #magicskill 9 1
 #custommagic 9600 100
 #custommagic 9600 10
-#gcost 10110
+#gcost 10010
 #hp 40
 #prot 0
 #att 15
@@ -1192,7 +1192,7 @@ Each may be from different ages, but all were students of Chiron."
 #clearmagic
 #magicskill 1 2
 #custommagic 9216 100
-#gcost 10100
+#gcost 10000
 #hp 24
 #prot 6
 #att 8
@@ -1790,7 +1790,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 #startdom 5
 #pathcost 60
 #homerealm 0
-#gcost 10040
+#gcost 10000
 
 -- Base Stats
 #hp 60 --end e 30 end d 40 end c 50 end b 60 end a 70
@@ -1964,7 +1964,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 #magicskill 9 1
 #custommagic 28928 100
 #custommagic 28928 10
-#gcost 10110
+#gcost 10010
 #hp 40
 #prot 0
 #att 15
@@ -2795,7 +2795,7 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 #magicskill 4 1
 #magicskill 9 1
 #custommagic 12288 100
-#gcost 10100
+#gcost 10000
 #clearspec
 #holy
 #inspirational 1
@@ -3273,7 +3273,7 @@ By continuously summoning the personal guard he led in his lifetime as individua
 #summary "Race: Humans riding things and other monsters with Rider-type Saint Graph designations.
 Military: Primarily mounted units.
 Magic: Water, Astral and Air. Weak Nature and Death.
-Priests: Weak. Strong with communions."
+Priests: Weak. Strong with communions.
 Both Forts and Temples cost more due to the cost of building and maintaining a stable and horse shrine."
 #color 0.55 0.30 0.05
 #secondarycolor 0.95 0.70 0.20
@@ -3538,12 +3538,13 @@ Just be careful what you call her...assuming you wish to remain human..."
 #name "Lion-Bodied Beast"
 #spr1 "Caster Faction/sphinx.png"
 #clearmagic
+#magicskill 9 1
 #clearspec
 #holy
 #quadruped
 #flying
 #regeneration 20
-#gcost 10210
+#gcost 10000
 #rpcost 4
 #goodmagicleader
 #size 9
@@ -3626,7 +3627,7 @@ Just be careful what you call her...assuming you wish to remain human..."
 #holy
 #masterrit 1
 #maxage 500
-#gcost 10300
+#gcost 10000
 #clearweapons
 #weapon 238
 #cleararmor
@@ -4264,7 +4265,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 #seduce 11
 #female
 #holy
-#gcost 10010
+#gcost 10000
 #cleararmor
 #drawsize -70
 #end
@@ -5169,7 +5170,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 #custommagic 52736 100
 #custommagic 52736 10
 #researchbonus -10
-#gcost 10110
+#gcost 10010
 #hp 40
 #prot 0
 #att 15
@@ -5350,13 +5351,19 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 #name "Colossal Monster"
 #descr "No one remembers what the Colossal Monster was before the madness took it. It is taller than a doorway and broader than a wagon, and it moves with the slow certainty of a landslide. It does not think, it does not tire, and it does not stop. Walls are an inconvenience. Soldiers are a smaller one. Where it passes, the ground is left torn and the silence is complete."
 #clearspec
+#poisonres 25
+#darkvision 100
+#poisonskin 20
+#siegebonus 5
+#humanoid
 #undisciplined
 #berserk 2
 #trample
-#gcost 270
-#rcost 55
+#str 20
+#gcost 60
+#rcost 37
 #clearweapons
-#weapon 29
+#weapon 92
 #drawsize -50
 #end
 
@@ -5925,7 +5932,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #magicskill 6 1
 #magicskill 8 3
 #homerealm 0
-#gcost 10100
+#gcost 10000
 #drawsize -40
 #end
 
@@ -6767,7 +6774,7 @@ Such is the bestial nature of Goetia."
 #clearmagic
 #magicskill 4 1
 #custommagic 4608 100
-#gcost 10100
+#gcost 10000
 #drawsize -20
 #end
 
@@ -6793,7 +6800,7 @@ Such is the bestial nature of Goetia."
 #magicskill 5 1
 #magicskill 7 1
 #custommagic 55808 100
-#gcost 10060
+#gcost 10000
 #drawsize -40
 #end
 
@@ -6814,7 +6821,7 @@ In other words, she exists infinitely within the universe that is herself."
 #magicskill 7 1
 #magicskill 5 3
 #custommagic 23040 100
-#gcost 10060
+#gcost 10020
 #drawsize -10
 #end
 
