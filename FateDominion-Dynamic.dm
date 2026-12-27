@@ -63,6 +63,7 @@
 #copystats 191
 #spr1 "Generic/DTW-S.png"
 #name "Dragon Tooth Saber"
+#descr "These are skeleton rank-and-file disposable soldiers meant to be readily expendable in battle. They are brought forth by planting the Dragon teeth in the ground, an inexpensive act allowing for a near-limitless amount to be created."
 #clearspec
 #coldres 15
 #poisonres 25
@@ -82,9 +83,10 @@
 -- Monster 5603
 -- Dragon Tooth Archer
 #newmonster 5603
-#copystats 1535
+#copystats 535
 #spr1 "Generic/DTW-A.png"
 #name "Dragon Tooth Archer"
+#descr "These are skeleton rank-and-file disposable soldiers meant to be readily expendable in battle. They are brought forth by planting the Dragon teeth in the ground, an inexpensive act allowing for a near-limitless amount to be created."
 #clearspec
 #coldres 15
 #poisonres 25
@@ -107,6 +109,7 @@
 #copystats 3361
 #spr1 "Generic/DTW-As.png"
 #name "Dragon Tooth Assassin"
+#descr "These are skeleton rank-and-file disposable soldiers meant to be readily expendable in battle. They are brought forth by planting the Dragon teeth in the ground, an inexpensive act allowing for a near-limitless amount to be created."
 #clearspec
 #coldres 15
 #poisonres 25
@@ -130,6 +133,16 @@
 #name "Sherlock Sphere"
 #descr "A mysterious sphere that helps Sherlock."
 #drawsize -70
+#end
+
+-- Monster 5606
+-- Lion Gate Warden
+#newmonster 5606
+#copystats 768
+#spr1 "Generic/door.png"
+#name "Lion Gate Warden"
+#descr "A golden gate crowned with a lion's face, raised by the Caster's art and bound to a single place. It cannot move, and it does not sleep. Whatever passes before it is weighed and remembered, and whatever it does not like does not pass again. Those who have stood before it say the lion's eyes follow them out of the room."
+#drawsize -60
 #end
 
 -- ============================================================
@@ -228,8 +241,8 @@
 -- Monster 5620
 #newmonster 5620
 #copystats 505
-#spr1 "Saber Faction/Artoria.png"
-#spr2 "Saber Faction/Artoria2.png"
+#spr1 "Saber_Faction/Artoria.png"
+#spr2 "Saber_Faction/Artoria2.png"
 #name "King of Knights"
 #fixedname "Artoria Pendragon"
 #descr "Artoria Pendragon, the legendary King of Knights and the Saber-class Heroic Spirit summoned by the Saber Faction. She wields the Holy Sword Excalibur and commands the protective wind of Invisible Air. At a time when chivalry was dying like a flower wilting away, she brought momentary peace and the last bit of prosperity to Britain with her sacred sword in hand."
@@ -266,7 +279,7 @@
 -- Monster 5621
 #newmonster 5621
 #copystats 505
-#spr1 "Saber Faction/Artoria Alter.png"
+#spr1 "Saber_Faction/Artoria_Alter.png"
 #name "Dark-Tainted Tyrant"
 #fixedname "Artoria Pendragon"
 #descr "Corrupted by the curse of the Holy Grail, this is the merciless side of the King of Knights. Or perhaps this is the true nature of the Ideal King that King Arthur sought to be. Altria controlled her own power and held back, but in this state, she wields her immense power without hesitation."
@@ -299,7 +312,7 @@
 -- Monster 5632
 #newmonster 5632
 #copystats 505
-#spr1 "Saber Faction/richard.png"
+#spr1 "Saber_Faction/richard.png"
 #name "Lionheart"
 #fixedname "Richard"
 #descr "Is he a valiant king, or a bloodthirsty conqueror? Richard I moved freely between legend and reality, myth and history. True to the name Lionheart, he is quite brave. He understands the consequences of his actions and while he is not quite either reckless or foolhardy, the way his emotions often dictate his behavior makes him a bit odd. He may calmly analyze the situation and then elect to allow a certain emotion explode in that situation, but ultimately allow all of his emotions to do so in the end making his personality troublesome to say the least."
@@ -338,7 +351,7 @@
 -- Enforcement Knight
 #newmonster 5624
 #copystats 6
-#spr1 "Saber Faction/Enforcement(S).png"
+#spr1 "Saber_Faction/Enforcement_S.png"
 #name "Enforcement Knight (Saber)"
 #descr "A sword-bearing enforcer trained to serve as an officer and field commander for the Saber Faction."
 #magicskill 9 1
@@ -359,7 +372,7 @@
 -- Spellsword
 #newmonster 5625
 #copystats 6
-#spr1 "Saber Faction/spellsword.png"
+#spr1 "Saber_Faction/spellsword.png"
 #name "Spellsword"
 #descr "Spellswords are warriors who blend martial prowess with arcane knowledge, wielding enchanted blades while channeling magic to enhance their combat abilities. Trained to fight at the forefront of battle, they strike with the precision of a swordsman and the versatility of a mage, embodying the Saber faction's union of steel and sorcery."
 #holy
@@ -385,7 +398,7 @@
 -- False Servant Saber
 #newmonster 5626
 #copystats 505
-#spr1 "Saber Faction/False_servant.png"
+#spr1 "Saber_Faction/False_servant.png"
 #name "False Servant Saber"
 #descr "An imperfectly summoned high-tier Servant possessing immense divine affinity over Earth and Fire."
 #holy
@@ -416,7 +429,7 @@
 -- Shinsengumi
 #newmonster 5634
 #copystats 1396
-#spr1 "Saber Faction/samurai.png"
+#spr1 "Saber_Faction/samurai.png"
 #name "Shinsengumi Troop"
 #descr "Swordsmen of the Shinsengumi, the sworn blades of a fading shogunate, summoned back as Heroic Spirits to fight for a cause that history had already lost. They wear the pale-striped blue haori of the corps and carry the banner of makoto, sincerity. Their loyalty outlived their age. Death has not ended their oath, and they cut down all who stand against it."
 #clearspec
@@ -442,7 +455,7 @@
 -- Saber Fencer
 #newmonster 5627
 #copystats 287
-#spr1 "Saber Faction/Fencer.png"
+#spr1 "Saber_Faction/Fencer.png"
 #name "Saber Fencer"
 #descr "Lightly armored duelists specializing in swift strikes."
 #gcost 10010
@@ -462,7 +475,7 @@
 -- Saber Guard
 #newmonster 5628
 #copystats 1134
-#spr1 "Saber Faction/guard.png"
+#spr1 "Saber_Faction/guard.png"
 #name "Saber Guard"
 #descr "Disciplined heavy infantry equipped with longswords and shields to form strong battlelines."
 #clearspec
@@ -487,7 +500,7 @@
 -- Saber Elite
 #newmonster 5629
 #copystats 1399
-#spr1 "Saber Faction/Saber Elite.png"
+#spr1 "Saber_Faction/Saber_Elite.png"
 #name "Saber Elite"
 #descr "Heavily armored shock troops wielding massive two-handed blades to break enemy formations."
 #clearspec
@@ -510,7 +523,7 @@
 -- Rune Saber
 #newmonster 5630
 #copystats 4038
-#spr1 "Saber Faction/rune saber.png"
+#spr1 "Saber_Faction/rune_saber.png"
 #name "Rune Saber"
 #descr "Infantry imbued with arcane energy capable of striking enemies from afar with gust blasts before engaging in melee combat."
 #gcost 10040
@@ -533,7 +546,7 @@
 -- Shadow Servant Saber
 #newmonster 5631
 #copystats 505
-#spr1 "Saber Faction/Shadow_servant.png"
+#spr1 "Saber_Faction/Shadow_servant.png"
 #name "Shadow Servant Saber"
 #descr "A sacred Heroic Spirit vessel summoned from the dark Grail waters, possessing terrifying physical power."
 #holy
@@ -559,7 +572,7 @@
 -- Deathknight
 #newmonster 5633
 #copystats 505
-#spr1 "Saber Faction/deathknight.png"
+#spr1 "Saber_Faction/deathknight.png"
 #name "Deathknight"
 #descr "A knight of the dead who rides at the head of the host, bound to the Grail and to her sword. Death took her once, and the rites of the magi called her back with nothing left but duty and the cold edge of her blade. She fears nothing, tires of nothing, and feels nothing, and she leads her troops with a dreadful certainty that has not broken in a thousand battles."
 #gcost 10030
@@ -586,7 +599,7 @@
 -- Monster 5635
 #newmonster 5635
 #copystats 505
-#spr1 "Saber Faction/okita.png"
+#spr1 "Saber_Faction/okita.png"
 #name "Sakura Saber"
 #fixedname "Okita"
 #descr "Okita Souji, First Unit Captain of the police force that was active during the end of the shogunate, the Shinsengumi.
@@ -620,7 +633,7 @@ Of all the talented swordsmen in the group, Okita was revered as the strongest a
 -- Monster 5636
 #newmonster 5636
 #copystats 505
-#spr1 "Saber Faction/lancelot.png"
+#spr1 "Saber_Faction/lancelot.png"
 #name "Knight of the Lake"
 #fixedname "Lancelot"
 #descr "Lancelot is one of the Knights of the Round Table, praised as one of the strongest and most noble.
@@ -652,7 +665,7 @@ He served under King Arthur, but parted ways with the king after he fell in the 
 -- Monster 5637
 #newmonster 5637
 #copystats 505
-#spr1 "Saber Faction/muramasa.png"
+#spr1 "Saber_Faction/muramasa.png"
 #name "Swordsmith"
 #fixedname "Senji Muramasa"
 #descr "A swordsmith from Kuwana of the Ise Province, whose title was Uemon-no-jou during the Bunki Era of Japan. He is considered to be the founder of the swordsmith school famed for forging the sharpest swords of the Warring States period of Japan."
@@ -930,7 +943,7 @@ Priests: Weak"
 Crowned with the name of a Mesopotamian god, the sword Ea can cause a rupture in space.
 One of the most powerful Noble Phantasms, it is a sword that can cut apart worlds."
 #constlevel 13
-#spr "Archer Faction/ea.png"
+#spr "Archer_Faction/ea.png"
 #type 3
 #unique
 #restricteditem 12
@@ -987,7 +1000,7 @@ One of the most powerful Noble Phantasms, it is a sword that can cut apart world
 -- Monster 5640
 #newmonster 5640
 #copystats 3203
-#spr1 "Archer Faction/Nameless.png"
+#spr1 "Archer_Faction/Nameless.png"
 #name "Nameless"
 #descr "As his origin is slightly different than other Heroic Spirits, you cannot call him an official Heroic Spirit. Nameless-Type Servant. A slightly heroic average Joe that became a Servant. Even though he has been summoned as a Knight of the Bow, when he was alive, he was a mage rather than a bowman. His main weapon became a bow because he was weaker as a Heroic Spirit, and his combat style ultimately came down to sniping from afar."
 #size 3
@@ -1023,7 +1036,7 @@ One of the most powerful Noble Phantasms, it is a sword that can cut apart world
 -- Monster 5641
 #newmonster 5641
 #copystats 3203
-#spr1 "Archer Faction/Gilg.png"
+#spr1 "Archer_Faction/Gilg.png"
 #name "King of Heroes"
 #fixedname "Gilgamesh"
 #descr "Part god, part man, the king that ruled over the city-state of Uruk in Sumeria before the modern calendar.
@@ -1063,7 +1076,7 @@ He's a tyrant who sees his standards as absolute."
 -- Monster 5642
 #newmonster 5642
 #copystats 2977
-#spr1 "Archer Faction/chiron.png"
+#spr1 "Archer_Faction/chiron.png"
 #name "Great Sage of Centaurs"
 #fixedname "Chiron"
 #descr "A great sage of Greek myth.
@@ -1106,7 +1119,7 @@ Each may be from different ages, but all were students of Chiron."
 -- Enforcement Knight Archer
 #newmonster 5643
 #copystats 6
-#spr1 "Archer Faction/Enforcement(A).png"
+#spr1 "Archer_Faction/Enforcement_A.png"
 #name "Enforcement Knight (Archer)"
 #descr "The Bow of Decapitation capable of leading vast armies into battle."
 #size 4
@@ -1131,7 +1144,7 @@ Each may be from different ages, but all were students of Chiron."
 #newmonster 5644
 #copystats 85
 #size 4
-#spr1 "Archer Faction/Autonomous.png"
+#spr1 "Archer_Faction/Autonomous.png"
 #name "Autonomous Archer Unit"
 #descr "An Archer-class mechanical enemy serving as a security familiar capable of casting Fire spells."
 #clearspec
@@ -1152,7 +1165,7 @@ Each may be from different ages, but all were students of Chiron."
 -- False Servant Archer
 #newmonster 5645
 #copystats 505
-#spr1 "Archer Faction/False_servantA.png"
+#spr1 "Archer_Faction/False_servantA.png"
 #name "False Servant Archer"
 #descr "An imperfectly summoned high-tier Servant possessing immense divine affinity over Air and Fire."
 #clearspec
@@ -1184,7 +1197,7 @@ Each may be from different ages, but all were students of Chiron."
 -- Yaga Archer
 #newmonster 5650
 #copystats 505
-#spr1 "Archer Faction/yaga.png"
+#spr1 "Archer_Faction/yaga.png"
 #name "Yaga Archer"
 #descr "A hooded hunter of the old forest, half beast in his face and fur, wholly a woodsman in his bearing. He wears a green coat dark with the damp of the undergrowth and carries a longbow taller than most men would care to draw. The winds speak to him, and when he looses an arrow, the air bends to guide it to its mark."
 #clearspec
@@ -1215,7 +1228,7 @@ Each may be from different ages, but all were students of Chiron."
 -- Archer Infantry
 #newmonster 5646
 #copystats 1134
-#spr1 "Archer Faction/guardA.png"
+#spr1 "Archer_Faction/guardA.png"
 #name "Archer Infantry"
 #descr "Disciplined heavy archer infantry equipped with composite bows to form strong battlelines."
 #clearspec
@@ -1237,7 +1250,7 @@ Each may be from different ages, but all were students of Chiron."
 -- Archer Elite
 #newmonster 5647
 #copystats 219
-#spr1 "Archer Faction/Archer Elite.png"
+#spr1 "Archer_Faction/Archer_Elite.png"
 #name "Archer Elite"
 #size 5
 #descr "Mechanical heavily armored shock troops wielding massive guns to break enemy formations."
@@ -1262,7 +1275,7 @@ Each may be from different ages, but all were students of Chiron."
 -- Gazer
 #newmonster 5648
 #copystats 2962
-#spr1 "Archer Faction/Gazer.png"
+#spr1 "Archer_Faction/Gazer.png"
 #name "Gazer"
 #descr "Gazers are part of Phantasmal Species, giant eyeball-like creatures. When they die, they shed a tear that crystalizes into a Bloodstone Tear, a crystal being a powerful curse. Their Saint Graph designation is Archer, which allowed the Archer Faction to summon them."
 #prot 10
@@ -1276,7 +1289,7 @@ Each may be from different ages, but all were students of Chiron."
 -- Shadow Servant Archer
 #newmonster 5649
 #copystats 505
-#spr1 "Archer Faction/Shadow_servantA.png"
+#spr1 "Archer_Faction/Shadow_servantA.png"
 #name "Shadow Servant Archer"
 #descr "A sacred Heroic Spirit vessel summoned from the dark Grail waters with terrifying physical stats."
 #holy
@@ -1302,7 +1315,7 @@ Each may be from different ages, but all were students of Chiron."
 -- Musmahhu
 #newmonster 5651
 #copystats 2512
-#spr1 "Archer Faction/Musmahhu.png"
+#spr1 "Archer_Faction/Musmahhu.png"
 #name "Musmahhu"
 #descr "A Musmahhu, one of the serpent-dragons born of Tiamat’s primordial sea. Its scaled body is crowned with many heads, each filled with a venom that eats through whatever it touches. It spits gouts of corrosion that dissolve stone, steel, and flesh alike, leaving its enemies’ armor in ruins before the first blow lands."
 #clearspec
@@ -1317,7 +1330,7 @@ Each may be from different ages, but all were students of Chiron."
 -- Monster 5652
 #newmonster 5652
 #copystats 505
-#spr1 "Archer Faction/robin hood.png"
+#spr1 "Archer_Faction/robin_hood.png"
 #name "Hunter of the Woods"
 #fixedname "Robin Hood"
 #descr "A faceless, nameless, chivalrous thief.
@@ -1356,7 +1369,7 @@ Originally Robin Hood stood against the tyrant John Lackland, but it is said he 
 -- Monster 5653
 #newmonster 5653
 #copystats 505
-#spr1 "Archer Faction/Atalanta.png"
+#spr1 "Archer_Faction/Atalanta.png"
 #name "Hunter of Chastity"
 #fixedname "Atalanta"
 #descr "A famous female hunter from Greek mythology.
@@ -1394,7 +1407,7 @@ She was also a member of the Argonauts, a group which housed every hero in Greec
 -- Monster 5654
 #newmonster 5654
 #copystats 505
-#spr1 "Archer Faction/Tristan.png"
+#spr1 "Archer_Faction/Tristan.png"
 #name "Child of Sadness"
 #fixedname "Tristan"
 #descr "One of the Knights of the Round Table in the Legend of King Arthur.
@@ -1683,7 +1696,7 @@ Priests: Standard"
 -- Hound of Culann
 #newmonster 5660
 #copystats 600
-#spr1 "Lancer Faction/cu1.png"
+#spr1 "Lancer_Faction/cu1.png"
 #name "Hound of Culann"
 #fixedname "Cú Chulainn"
 #descr "As a child, he grew up with the name Setanta. After killing the fierce watchdog of the wealthy merchant Culann in self-defence, he offered to take its place until a replacement could be reared, hence he became the Hound of Culann.
@@ -1723,7 +1736,7 @@ As an adult, he was tasked to enter a place called the Land of Shadows. After ov
 -- Goddess of the Netherworld
 #newmonster 5661
 #copystats 600
-#spr1 "Lancer Faction/eresh.png"
+#spr1 "Lancer_Faction/eresh.png"
 #name "Goddess of the Netherworld"
 #fixedname "Ereshkigal"
 #descr "The goddess of the underworld in Sumerian mythology.
@@ -1765,7 +1778,7 @@ From the day of her birth, she was entrusted with the governance of the underwor
 -- Monster 5671
 #newmonster 5671
 #copystats 855
-#spr1 "Lancer Faction/Valkyrie.png"
+#spr1 "Lancer_Faction/Valkyrie.png"
 #name "Walküre"
 #fixedname "Ortlinde"
 #descr "Warrior maidens clad in armor.
@@ -1810,7 +1823,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Monster 5672
 #newmonster 5672
 #copystats 855
-#spr1 "Lancer Faction/Hildr.png"
+#spr1 "Lancer_Faction/Hildr.png"
 #name "Walküre"
 #fixedname "Hildr"
 #descr "Warrior maidens clad in armor.
@@ -1854,7 +1867,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Monster 5673
 #newmonster 5673
 #copystats 855
-#spr1 "Lancer Faction/Thrud.png"
+#spr1 "Lancer_Faction/Thrud.png"
 #name "Walküre"
 #fixedname "Thrúd"
 #descr "Warrior maidens clad in armor.
@@ -1905,7 +1918,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Enforcement Knight Lancer
 #newmonster 5662
 #copystats 6
-#spr1 "Lancer Faction/Enforcement(L).png"
+#spr1 "Lancer_Faction/Enforcement_L.png"
 #name "Enforcement Knight (Lancer)"
 #descr "The Spear of Decapitation capable of leading vast armies into battle."
 #size 4
@@ -1928,7 +1941,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Celtic Lancer
 #newmonster 5663
 #copystats 1774
-#spr1 "Lancer Faction/Celtic Lancer.png"
+#spr1 "Lancer_Faction/Celtic_Lancer.png"
 #name "Celtic Lancer"
 #descr "Warriors in the Land of Shadows excel at many arts, and no warrior is ever raised to merely thrust a spear. Celtic Lancer training includes Nature and Glamour magic."
 #clearspec
@@ -1953,7 +1966,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- False Servant Lancer
 #newmonster 5664
 #copystats 505
-#spr1 "Lancer Faction/False_servantL.png"
+#spr1 "Lancer_Faction/False_servantL.png"
 #name "False Servant Lancer"
 #descr "An imperfectly summoned high-tier Servant possessing immense divine affinity over Nature, and Glamour."
 #holy
@@ -1982,7 +1995,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Lycanthrope
 #newmonster 5674
 #copystats 3430
-#spr1 "Lancer Faction/Lycanthrope.png"
+#spr1 "Lancer_Faction/Lycanthrope.png"
 #name "Lycanthrope"
 #descr "A Heroic Spirit bound to the shape of the wolf, the Lycanthrope fights with a spear in hand and the hunger of a beast beneath the skin. In the moment of the charge, the man gives way to the predator, and the spear becomes as much a fang as a weapon. Wherever the Lycanthrope hunts, prey is run to ground and the line breaks before the pack."
 #size 6
@@ -2011,7 +2024,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Amazoness Lancer
 #newmonster 5665
 #copystats 1681
-#spr1 "Lancer Faction/amazon.png"
+#spr1 "Lancer_Faction/amazon.png"
 #name "Amazoness Lancer"
 #descr "Daughter of a nation of warrior women, the Amazoness Lancer was raised to the spear before she could read. She rides and fights as one with her mount, striking with the discipline of a veteran and the pride of a people who answer to no king. Where her line charges, the enemy learns that no army is too proud to be broken."
 #clearspec
@@ -2026,7 +2039,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Artificial Ronin
 #newmonster 5666
 #copystats 1245
-#spr1 "Lancer Faction/Artificial Ronin.png"
+#spr1 "Lancer_Faction/Artificial_Ronin.png"
 #name "Artificial Ronin"
 #descr "Artificial Ronin are artificial warriors forged to imitate the skill and spirit of legendary spearmen. Though lacking the souls of true heroes, their unnatural bodies possess extraordinary speed and discipline, allowing them to fight with ruthless precision on the battlefield."
 #size 4
@@ -2049,7 +2062,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Lahmu
 #newmonster 5667
 #copystats 2176
-#spr1 "Lancer Faction/Lahmu.png"
+#spr1 "Lancer_Faction/Lahmu.png"
 #name "Lahmu"
 #descr "Laḫmu are a species of New Humanity spawned as the children of Tiamat. Within mythology, they are known as the first divinity birthed by Tiamat, their name meaning mud. Their Saint Graph designation is Lancer, which allowed the Lancer Faction to summon them."
 #hp 30
@@ -2070,7 +2083,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Bicorn
 #newmonster 5668
 #copystats 3527
-#spr1 "Lancer Faction/Bicorn.png"
+#spr1 "Lancer_Faction/Bicorn.png"
 #name "Bicorn"
 #descr "Bicorns are monstrous magical beasts born from ancient legends. Their immense strength and savage nature make them formidable mounts and shock troops, charging fearlessly into battle with enough force to shatter even heavily armored foes. Their Saint Graph designation is Lancer, which allowed the Lancer Faction to summon them."
 #clearspec
@@ -2085,7 +2098,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Shadow Servant Lancer
 #newmonster 5669
 #copystats 505
-#spr1 "Lancer Faction/Shadow_servantL.png"
+#spr1 "Lancer_Faction/Shadow_servantL.png"
 #name "Shadow Servant Lancer"
 #descr "A sacred Heroic Spirit vessel summoned from the dark Grail waters with terrifying physical stats."
 #holy
@@ -2111,7 +2124,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Maha Naga
 #newmonster 5670
 #copystats 216
-#spr1 "Lancer Faction/mahanaga.png"
+#spr1 "Lancer_Faction/mahanaga.png"
 #name "Maha Naga"
 #descr "Maha Naga are ancient serpent dragons of immense size and power. Their massive bodies and supernatural strength make them terrifying beasts of war, capable of crushing warriors beneath their coils and laying waste to entire formations with ease."
 #clearspec
@@ -2125,6 +2138,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 #eyes 4
 #unsurr 1
 #drawsize -20
+#maxage 500
 #end
 
 
@@ -2132,7 +2146,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Gareth
 #newmonster 5675
 #copystats 381
-#spr1 "Lancer Faction/gareth.png"
+#spr1 "Lancer_Faction/gareth.png"
 #name "Heavy Lancer"
 #descr "An armored lancer built to break lines. The Heavy Lancer trades speed for the crushing weight of a single, unstoppable charge."
 #clearspec
@@ -2154,7 +2168,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 -- Monster 5676
 #newmonster 5676
 #copystats 1844
-#spr1 "Lancer Faction/Scathach.png"
+#spr1 "Lancer_Faction/Scathach.png"
 #name "Witch of Dún Scáith"
 #fixedname "Scáthach"
 #descr "A warrior queen from Celtic and Ulster legend.
@@ -2189,7 +2203,7 @@ She also taught his son, Connla."
 -- Monster 5677
 #newmonster 5677
 #copystats 505
-#spr1 "Lancer Faction/karna.png"
+#spr1 "Lancer_Faction/karna.png"
 #name "Hero of Charity"
 #fixedname "Karna"
 #descr "The great hero of the Mahabharata, an epic, ancient Indian poem.
@@ -2224,7 +2238,7 @@ By the time Karna faced his half brother he was unable to move due to multiple l
 -- Monster 5678
 #newmonster 5678
 #copystats 505
-#spr1 "Lancer Faction/percival.png"
+#spr1 "Lancer_Faction/percival.png"
 #name "Knight of the Dove"
 #fixedname "Percival"
 #descr "The knight who holds the second seat at King Arthur's Knights of the Round Table.
@@ -2551,9 +2565,9 @@ Priests: Weak."
 -- Monster of Gorgon
 #newmonster 5680
 #copystats 138
-#spr1 "Rider Faction/medusa1.png"
-#spr2 "Rider Faction/medusa2.png"
-#unmountedspr1 "Rider Faction/medusa3.png"
+#spr1 "Rider_Faction/medusa1.png"
+#spr2 "Rider_Faction/medusa2.png"
+#unmountedspr1 "Rider_Faction/medusa3.png"
 #name "Monster of Gorgon"
 #fixedname "Medusa"
 #descr "The youngest of the three Gorgon sisters in Greek mythology.
@@ -2590,7 +2604,7 @@ Originally an earth goddess, due to the Olympian gods and the fanatical beliefs 
 -- Voyager of the Storm
 #newmonster 5681
 #copystats 505
-#spr1 "Rider Faction/Drake.png"
+#spr1 "Rider_Faction/Drake.png"
 #name "Voyager of the Storm"
 #fixedname "Francis Drake"
 #descr "Adventurer, privateer, and captain of a fleet.
@@ -2630,7 +2644,7 @@ This is why she is called The Woman Who Brought Down the Sun."
 -- Monster 5693
 #newmonster 5693
 #copystats 3525
-#spr1 "Rider Faction/bucephalus.png"
+#spr1 "Rider_Faction/bucephalus.png"
 #name "Bucephalus"
 #descr "The legendary black warhorse of the Conqueror King. Armored in crimson and gold, it carries its rider into the thick of battle and will not break, whatever stands in front of it."
 #clearspec
@@ -2652,9 +2666,9 @@ This is why she is called The Woman Who Brought Down the Sun."
 -- Monster 5694
 #newmonster 5694
 #copystats 505
-#spr1 "Rider Faction/iskandar.png"
-#spr2 "Rider Faction/iskandar2.png"
-#unmountedspr1 "Rider Faction/iskandar3.png"
+#spr1 "Rider_Faction/iskandar.png"
+#spr2 "Rider_Faction/iskandar2.png"
+#unmountedspr1 "Rider_Faction/iskandar3.png"
 #name "King of Conquerors"
 #fixedname "Iskandar"
 #descr "Iskandar is the Persian name of Alexander III. He is also known by the name Dhul-Qarnayn, or he of the two horns.
@@ -2701,7 +2715,7 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- Favourite Steed
 #newmonster 5682
 #copystats 232
-#spr1 "Rider Faction/red hare.png"
+#spr1 "Rider_Faction/red_hare.png"
 #name "Favourite Steed"
 #descr "Many heroes in history were accompanied by their favourite steeds. Eventually their tales mixed and resulted in their current form. For many, this symbolizes the close bond between rider and horse."
 #att 15
@@ -2727,8 +2741,8 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- Wyvern Rider
 #newmonster 5683
 #copystats 346
-#spr1 "Rider Faction/Dobrynya.png"
-#unmountedspr1 "Rider Faction/Dobrynya2.png"
+#spr1 "Rider_Faction/Dobrynya.png"
+#unmountedspr1 "Rider_Faction/Dobrynya2.png"
 #name "Wyvern Rider"
 #descr "A seasoned Rider who has forged a powerful bond with a young wyvern. Fearless and highly mobile, they strike from the skies before swooping away from danger. Their mastery of astrology, air magic, and mounted combat allows them to devastate entire battlefields. Their bonds are so tight that neither will abandon the other on the battlefield."
 #clearspec
@@ -2746,10 +2760,10 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 #newmonster 5684
 #copystats 440
 #name "Holy Knight (Fate)"
-#spr1 "Rider Faction/georgios_horse.png"
-#spr2 "Rider Faction/georgios_horse2.png"
-#unmountedspr1 "Rider Faction/georgios.png"
-#unmountedspr2 "Rider Faction/georgios2.png"
+#spr1 "Rider_Faction/georgios_horse.png"
+#spr2 "Rider_Faction/georgios_horse2.png"
+#unmountedspr1 "Rider_Faction/georgios.png"
+#unmountedspr2 "Rider_Faction/georgios2.png"
 #descr "A rider who took his vows in the saddle, sworn to carry the faith wherever the road leads. Clad in blessed mail and borne by a warhorse trained for the charge. The wicked scatter before him, and the faithful follow, for where he rides, the light rides with him."
 #clearspec
 #skilledrider 3
@@ -2771,7 +2785,7 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- Unicorn Chariot
 #newmonster 5685
 #copystats 3525
-#spr1 "Rider Faction/False_servantR2.png"
+#spr1 "Rider_Faction/False_servantR2.png"
 #name "Unicorn Chariot"
 #size 6
 #holy
@@ -2785,8 +2799,8 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- False Servant Rider
 #newmonster 5686
 #copystats 1366
-#spr1 "Rider Faction/False_servantR.png"
-#unmountedspr1 "Rider Faction/False_servantR3.png"
+#spr1 "Rider_Faction/False_servantR.png"
+#unmountedspr1 "Rider_Faction/False_servantR3.png"
 #name "False Servant Rider"
 #descr "An imperfectly summoned high-tier Servant possessing immense divine affinity over Water, Air and Astral."
 #clearmagic
@@ -2826,7 +2840,7 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- Wyvern Dread
 #newmonster 5687
 #copystats 520
-#spr1 "Rider Faction/Wyvern Dread.png"
+#spr1 "Rider_Faction/Wyvern_Dread.png"
 #name "Wyvern Dread"
 #gcost 10053
 #drawsize -25
@@ -2837,7 +2851,7 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- Kelpie
 #newmonster 5688
 #copystats 3647
-#spr1 "Rider Faction/kelpie.png"
+#spr1 "Rider_Faction/kelpie.png"
 #name "Kelpie (Fate)"
 #descr "A spirit of the black water, a horse of legend that waits at the edge of the river for a weary traveler to climb onto its back. Its mane drips and its eyes are gentle, and none who see it can resist coming closer. Those who mount it are carried into the deep, and the river keeps the rest."
 #clearspec
@@ -2855,7 +2869,7 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- Horse Archer
 #newmonster 5689
 #copystats 769
-#spr1 "Rider Faction/centaur archer.png"
+#spr1 "Rider_Faction/centaur_archer.png"
 #name "Centaur Archer"
 #descr "Plains-born centaurs are the swiftest of riders, and their archers are the first to cross any horizon. They shoot at full gallop, wheeling around the enemy’s flanks and loosing arrow after arrow before an answer can be raised. To them, a battlefield is only open ground, and open ground is home."
 #clearspec
@@ -2878,8 +2892,8 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- Shadow Servant Rider
 #newmonster 5690
 #copystats 505
-#spr1 "Rider Faction/Shadow_servantR.png"
-#unmountedspr1 "Rider Faction/False_servantR3.png"
+#spr1 "Rider_Faction/Shadow_servantR.png"
+#unmountedspr1 "Rider_Faction/False_servantR3.png"
 #name "Shadow Servant Rider"
 #descr "A sacred Heroic Spirit vessel summoned from the dark Grail waters with terrifying physical stats."
 #holy
@@ -2909,7 +2923,7 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- Uridimmu
 #newmonster 5691
 #copystats 1808
-#spr1 "Rider Faction/Manticore.png"
+#spr1 "Rider_Faction/Manticore.png"
 #name "Uridimmu"
 #descr "A mad lion of the ancient world, part beast and part man, born when the sea-mother bred monsters against the gods. It runs on four legs with a warrior’s torso rising from its shoulders, ranging ahead of the riders and tearing into the enemy line before the host arrives."
 #clearweapons
@@ -2922,7 +2936,7 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- Pirate Commander
 #newmonster 5692
 #copystats 302
-#spr1 "Rider Faction/Pirate Commander.png"
+#spr1 "Rider_Faction/Pirate_Commander.png"
 #name "Pirate Commander"
 #descr "These pirates are armed with flintlocks."
 #clearspec
@@ -2939,7 +2953,7 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- centaur rider
 #newmonster 5695
 #copystats 769
-#spr1 "Rider Faction/centaur rider.png"
+#spr1 "Rider_Faction/centaur_rider.png"
 #name "Holy Centaur Infantry"
 #descr "These are the chosen of the plains, centaurs who took up spear and shield as a sacred calling. Blessed and armored head to hoof, they advance as one living wall, and their faith holds the line as surely as their steel."
 #clearspec
@@ -2963,7 +2977,7 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- centaur assassin
 #newmonster 5696
 #copystats 769
-#spr1 "Rider Faction/centaur assassin.png"
+#spr1 "Rider_Faction/centaur_assassin.png"
 #name "Centaur Infantry"
 #descr "Faster than any foot soldier and deadlier than any lancer, this centaur fights with a blade in each hand and the reins in neither. It charges into the thick of the enemy and cuts down all around it, spinning and striking without pause, trusting its speed to keep it ahead of every answering blow."
 #clearspec
@@ -2987,8 +3001,8 @@ He earned the title of Pharaoh in Egypt, and defeated the powerful Persian kingd
 -- Monster 5697
 #newmonster 5697
 #copystats 505
-#spr1 "Rider Faction/achilles_chariot.png"
-#unmountedspr1 "Rider Faction/achilles.png"
+#spr1 "Rider_Faction/achilles_chariot.png"
+#unmountedspr1 "Rider_Faction/achilles.png"
 #name "Swift Hero"
 #fixedname "Achilles"
 #descr "One of the best-known heroes of Greek myth.
@@ -3025,7 +3039,7 @@ The Achilles tendon is named for the legend of Achilles's one and only weakness,
 -- Monster 5698
 #newmonster 5698
 #copystats 505
-#spr1 "Rider Faction/ozy.png"
+#spr1 "Rider_Faction/ozy.png"
 #name "King of Gods"
 #fixedname "Ozymandias"
 #descr "A figure dating from the 14th-13th Centuries BC.
@@ -3066,7 +3080,7 @@ He is also known as Ramesses II and Meryamun."
 -- Monster 5699
 #newmonster 5699
 #copystats 505
-#spr1 "Rider Faction/Jiang Ziya.png"
+#spr1 "Rider_Faction/Jiang_Ziya.png"
 #name "Grand Duke of Qi"
 #fixedname "Jiang Ziya"
 #descr "A legendary tactician from ancient China. Born Jiang Shang, he is also known as Shi Shangfu, Jiang Taigong. One day, he was fishing on the north bank of the Wei River when King Wen of the Zhou dynasty happened by. King Wen realized he had found the sage his father Taigong had been waiting for.
@@ -3390,15 +3404,15 @@ Both Forts and Temples cost more due to the cost of building and maintaining a s
 -- Witch of Betrayal
 #newmonster 5700
 #copystats 251
-#spr1 "Caster Faction/medea.png"
+#spr1 "Caster_Faction/medea.png"
 #name "Witch of Betrayal"
 #fixedname "Medea"
 #descr "The daughter of King Aeetes, holder of the Golden Fleece, she was taught Magecraft by the moon goddess Hecate.
 Taken from her country by the hero Jason, after a long, aimless journey, she was branded the Witch of Betrayal and left this world."
 #clearmagic
-#magicskill 4
-#magicskill 5
-#magicskill 6
+#magicskill 4 1
+#magicskill 5 1
+#magicskill 6 1
 #clearspec
 #size 3
 #female
@@ -3428,7 +3442,7 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 -- Child of Prophecy
 #newmonster 5701
 #copystats 251
-#spr1 "Caster Faction/castoria.png"
+#spr1 "Caster_Faction/castoria.png"
 #name "Child of Prophecy"
 #fixedname "Artoria"
 #descr "Artoria Caster is a version of Artoria Pendragon who was the Child of Prophecy chosen by the Staff of Selection rather than the Sword of Selection. Her appearance is during the midway point in her journey of eventually arriving at Camelot."
@@ -3460,7 +3474,7 @@ Taken from her country by the hero Jason, after a long, aimless journey, she was
 -- Monster 5712
 #newmonster 5712
 #copystats 2578
-#spr1 "Caster Faction/circe.png"
+#spr1 "Caster_Faction/circe.png"
 #name "Queen of Witches"
 #fixedname "Circe"
 #descr "The famed witch of temptation and decadence from Greek myth.
@@ -3502,7 +3516,7 @@ Just be careful what you call her...assuming you wish to remain human..."
 -- Nature Druid
 #newmonster 5702
 #copystats 2468
-#spr1 "Caster Faction/druid.png"
+#spr1 "Caster_Faction/druid.png"
 #name "Nature Druid"
 #descr "The Druids are philosophers, mages and priests. They serve as high priests and are present at every major religious ceremony in the realm. The Druidic lore includes astrology and Earth magic. A very classic type of caster."
 #end
@@ -3512,7 +3526,7 @@ Just be careful what you call her...assuming you wish to remain human..."
 -- Daemon
 #newmonster 5703
 #copystats 87
-#spr1 "Caster Faction/demon.png"
+#spr1 "Caster_Faction/demon.png"
 #name "Daemon"
 #descr "Demons are existences identified in the World of Magecraft as beings that exist within the Laws of Nature, but also distort the flow of such laws by the exercise of unnecessary powers. They are naturally attuned to various forms of magecraft."
 #clearspec
@@ -3531,38 +3545,11 @@ Just be careful what you call her...assuming you wish to remain human..."
 #end
 
 
--- Monster 5704
--- Lion-Bodied Beast
-#newmonster 5704
-#copystats 2138
-#name "Lion-Bodied Beast"
-#spr1 "Caster Faction/sphinx.png"
-#clearmagic
-#magicskill 9 1
-#clearspec
-#holy
-#quadruped
-#flying
-#regeneration 20
-#gcost 10000
-#rpcost 4
-#goodmagicleader
-#size 9
-#hp 93
-#str 21
-#def 14
-#mapmove 26
-#descr "Sphinx are typically regarded as creatures with a man's face and a lion's body. They possess wings capable of flight. They are Phantasmal Species of the Divine Beast rank, said to potentially be more powerful than even Dragons and called creatures of near divinity. They are of such strength that even combat with Servants may leave them with relatively little damage depending on circumstances. Such damage is regenerated in the blink of an eye. The Sphinx's Saint Graph designation is Caster, which allowed the Caster Faction to summon them."
-#homerealm 0
-#drawsize -25
-#end
-
-
 -- Monster 5705
 -- Caster Naga
 #newmonster 5705
 #copystats 1321
-#spr1 "Caster Faction/naga.png"
+#spr1 "Caster_Faction/naga.png"
 #name "Caster Naga"
 #descr "Naga Casters are ancient serpent beings gifted with powerful mystical knowledge. Their mastery of sorcery allows them to command the battlefield from afar, weaving potent spells while their serpentine bodies protect them from those who dare approach."
 #holy
@@ -3588,7 +3575,7 @@ Just be careful what you call her...assuming you wish to remain human..."
 #copystats 244
 #name "Clock Tower Magus"
 #descr "A distinguished magus of the Clock Tower, renowned for his exceptional talent and mastery of magecraft. Calm and dignified, he approaches every battle with meticulous preparation and absolute confidence. Though he possesses the bearing of an aristocrat, he is surprisingly courteous toward his peers. His knowledge of the arcane arts is said to rival the greatest scholars of his generation."
-#spr1 "Caster Faction/wodime.png"
+#spr1 "Caster_Faction/wodime.png"
 #clearspec
 #okleader
 #okmagicleader
@@ -3607,7 +3594,7 @@ Just be careful what you call her...assuming you wish to remain human..."
 -- False Servant Caster
 #newmonster 5707
 #copystats 505
-#spr1 "Caster Faction/False_servantC.png"
+#spr1 "Caster_Faction/False_servantC.png"
 #name "False Servant Caster"
 #descr "An imperfectly summoned high-tier Servant possessing immense divine affinity over magic."
 #att 10
@@ -3645,7 +3632,7 @@ Just be careful what you call her...assuming you wish to remain human..."
 -- Spellbook
 #newmonster 5708
 #copystats 331
-#spr1 "Caster Faction/spellbook.png"
+#spr1 "Caster_Faction/spellbook.png"
 #name "Spellbook"
 #descr "Spellbooks are enchanted tomes imbued with magical power and bound to the service of their masters."
 #clearspec
@@ -3658,7 +3645,7 @@ Just be careful what you call her...assuming you wish to remain human..."
 -- Shadow Summon
 #newmonster 5709
 #copystats 474
-#spr1 "Caster Faction/shapeshifter.png"
+#spr1 "Caster_Faction/shapeshifter.png"
 #name "Shadow Summon"
 #descr "Shadows are creatures born from the darkness between worlds, drawn forth by forbidden magic."
 #clearspec
@@ -3686,7 +3673,7 @@ Just be careful what you call her...assuming you wish to remain human..."
 -- Summoned Soldier
 #newmonster 5710
 #copystats 3847
-#spr1 "Caster Faction/soldier.png"
+#spr1 "Caster_Faction/soldier.png"
 #name "Summoned Soldier"
 #descr "Summoned Soldiers are warriors conjured from magical essence and bound to serve their master. Though lacking the experience of seasoned veterans, they fight without hesitation, forming disciplined ranks wherever their summoner calls them to battle."
 #magicbeing
@@ -3698,7 +3685,7 @@ Just be careful what you call her...assuming you wish to remain human..."
 -- Shadow Servant Caster
 #newmonster 5711
 #copystats 505
-#spr1 "Caster Faction/Shadow_servantC.png"
+#spr1 "Caster_Faction/Shadow_servantC.png"
 #name "Shadow Servant Caster"
 #descr "A sacred Heroic Spirit vessel summoned from the dark Grail waters with terrifying physical stats."
 #holy
@@ -3719,13 +3706,39 @@ Just be careful what you call her...assuming you wish to remain human..."
 #drawsize -50
 #end
 
+-- Monster 5704
+-- Lion-Bodied Beast
+#newmonster 5704
+#copystats 2138
+#name "Lion-Bodied Beast"
+#spr1 "Caster_Faction/sphinx.png"
+#clearmagic
+#clearspec
+#holy
+#quadruped
+#flying
+#regeneration 20
+#homesick 40
+#magicbeing
+#gcost 10050
+#rcost 50
+#rpcost 50000
+#size 9
+#hp 93
+#str 21
+#def 14
+#mapmove 26
+#descr "Sphinx are typically regarded as creatures with a man's face and a lion's body. They possess wings capable of flight. They are Phantasmal Species of the Divine Beast rank, said to potentially be more powerful than even Dragons and called creatures of near divinity. They are of such strength that even combat with Servants may leave them with relatively little damage depending on circumstances. Such damage is regenerated in the blink of an eye. The Sphinx's Saint Graph designation is Caster, which allowed the Caster Faction to summon them."
+#homerealm 0
+#drawsize -25
+#end
 
 --Heroes
 -- Tamamo no Mae
 -- Monster 5713
 #newmonster 5713
 #copystats 3247
-#spr1 "Caster Faction/tamamo.png"
+#spr1 "Caster_Faction/tamamo.png"
 #name "Fox Priestess"
 #fixedname "Tamamo no Mae"
 #descr "A shrine maiden who wanted nothing more but to be a good wife.
@@ -3754,7 +3767,7 @@ Well, a lot happened and she was chased from the palace, then gave herself up to
 -- Monster 5714
 #newmonster 5714
 #copystats 505
-#spr1 "Caster Faction/merlin.png"
+#spr1 "Caster_Faction/merlin.png"
 #name "Magus of Flowers"
 #fixedname "Merlin"
 #descr "The vagabond of paradise. The court wizard, prophet, and adviser from the Legend of King Arthur. He would sometimes guide, sometimes cause trouble for, and sometimes aid King Arthur as he fought against his many enemies and overcame his many trials. He was a sage, but fundamentally not human. He was, in fact, a half-blood born of a human and an incubus.
@@ -3793,7 +3806,7 @@ He is one of the strongest Casters, but he isn't very good at magecraft. Why? Be
 -- Monster 5715
 #newmonster 5715
 #copystats 505
-#spr1 "Caster Faction/aesc.png"
+#spr1 "Caster_Faction/aesc.png"
 #name "Savior"
 #fixedname "Aesc"
 #descr "A dream from her younger days. The story of the witch from the land of rain, who loved gentle and peaceful tales. Despite being a faerie, the girl devised numerous forms of self-taught magecraft. Despite being a queen, the girl loved adventuring through the prairies. The initial form of the savior who would come to meet many a fate, pushback, and betrayals."
@@ -3853,7 +3866,7 @@ He is one of the strongest Casters, but he isn't very good at magecraft. Why? Be
 #copyspell "Power of the Spheres"
 #nextspell "Astral Shield"
 #name "Territory Creation A"
-#details "Magic bonus: +1 for all paths except blood and holy. Paralysis strength: 12 + astral mage level (reduced by weapon length, magic resistance negates)"
+#descr "Magic bonus: +1 for all paths except blood and holy. Paralysis strength: 12 + astral mage level (reduced by weapon length, magic resistance negates)"
 #school 0
 #researchlevel 7
 #path 0 4
@@ -3869,7 +3882,7 @@ He is one of the strongest Casters, but he isn't very good at magecraft. Why? Be
 #copyspell "Power of the Spheres"
 #nextspell "Astral Shield"
 #name "Territory Creation C"
-#details "Magic bonus: +1 for all paths except blood and holy. Paralysis strength: 12 + astral mage level (reduced by weapon length, magic resistance negates)"
+#descr "Magic bonus: +1 for all paths except blood and holy. Paralysis strength: 12 + astral mage level (reduced by weapon length, magic resistance negates)"
 #school 0
 #researchlevel 4
 #path 0 4
@@ -3933,8 +3946,20 @@ Circe unleashes her beloved piglets to trample the boorish men she invited to he
 #onlymnr "Queen of Witches"
 #end
 
-
-
+-- Summon Lion Gate Wardens
+#selectspell 2286
+#name "Summon Lion Gate Wardens"
+#descr "The caster summons a force of Lion Gate Wardens."
+#school 0
+#researchlevel 3
+#path 0 4
+#pathlevel 0 3
+#fatiguecost 1500
+#effect 10021
+#damage 5606
+#nreff 3
+#restricted "Caster Faction"
+#end
 
 -- ============================================================
 -- FUTURE SITES - CASTER (nation overview: heroes & summons)
@@ -3959,6 +3984,7 @@ Circe unleashes her beloved piglets to trample the boorish men she invited to he
 #homemon 5602 -- Dragon Tooth Saber (Summon Dragon Tooth Warriors)
 #homemon 5603 -- Dragon Tooth Archer
 #homemon 5604 -- Dragon Tooth Assassin
+#homemon 5606 -- Lion Gate Warden
 #end
 
 
@@ -3994,7 +4020,6 @@ Priests: Standard."
 #addreccom 5601
 #addreccom "Nature Druid"
 #addreccom "Daemon"
-#addreccom "Lion-Bodied Beast"
 #addreccom "Caster Naga"
 #addreccom "Clock Tower Magus"
 
@@ -4002,6 +4027,7 @@ Priests: Standard."
 #addrecunit "Spellbook"
 #addrecunit "Shadow Summon"
 #addrecunit "Summoned Soldier"
+#addrecunit "Lion-Bodied Beast"
 
 -- Heroes
 #hero1 5713
@@ -4062,7 +4088,7 @@ Priests: Standard."
 #mainlevel 3
 #secondarypath 0
 #secondarylevel 2
-#spr "Assassin Faction/Azrael.png"
+#spr "Assassin_Faction/Azrael.png"
 #type 2
 #unique
 #restricteditem 14
@@ -4085,7 +4111,7 @@ Priests: Standard."
 
 #newweapon
 #name "Shiki's Knife"
-#damage 2
+#dmg 2
 #att 1
 #pierce
 #secondaryeffect "Soul Slay"
@@ -4126,7 +4152,7 @@ Priests: Standard."
 -- Nameless Samurai
 #newmonster 5720
 #copystats 505
-#spr1 "Assassin Faction/kojiro.png"
+#spr1 "Assassin_Faction/kojiro.png"
 #name "Nameless Samurai"
 #fixedname "Sasaki Kojiro"
 #descr "A swordsman known as the rival of Miyamoto Musashi, one of the greatest swordmasters of Japan. A true prodigy who mastered Ganryu at a young age, and seen as someone without equal."
@@ -4134,6 +4160,7 @@ Priests: Standard."
 #size 3
 #researchbonus -10
 #stealthy 5
+#darkvision 50
 #clearmagic
 #magicskill 1 1
 #magicskill 5 1
@@ -4162,7 +4189,7 @@ Priests: Standard."
 -- Cursed Arm
 #newmonster 5721
 #copystats 505
-#spr1 "Assassin Faction/cursedarm.png"
+#spr1 "Assassin_Faction/cursedarm.png"
 #name "Cursed Arm"
 #fixedname "Hassan"
 #descr "A skeletal assassin. The leader of a cult of assassins based in the Middle East, also known as the Old Man of the Mountain. One of the leaders of the legendary group of Nizari whose name would later become the root word for the English assassin. There are nineteen Old Men of the Mountain, each with their own abilities."
@@ -4173,6 +4200,7 @@ Priests: Standard."
 #stealthy 25
 #assassin
 #patience 2
+#darkvision 100
 #clearmagic
 #magicskill 0 2
 #magicskill 1 1
@@ -4202,11 +4230,11 @@ Priests: Standard."
 -- King Hassan
 #newmonster 5730	
 #copystats 505
-#spr1 "Assassin Faction/king.png"
+#spr1 "Assassin_Faction/king.png"
 #name "First Hassan"
 #fixedname "Old Man of the Mountain"
 #descr "An assassin in a skull mask.
-With the creation of the cult of assassins, the name "Old Man of the Mountain" became a hereditary title.
+With the creation of the cult of assassins, the name 'Old Man of the Mountain' became a hereditary title.
 He is said to have been the first Hassan-i Sabbah.
 But the other 18 Hassans and the other members of the cult don't know his true identity, nor is there any evidence that he actually existed."
 #clearspec
@@ -4218,6 +4246,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 #patience 2
 #blink
 #reform
+#darkvision 100
 #userestricteditem 14
 #clearmagic
 #magicskill 0 1
@@ -4256,7 +4285,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 -- Mata Hari
 #newmonster 5731
 #copystats 3460
-#spr1 "Assassin Faction/mata.png"
+#spr1 "Assassin_Faction/mata.png"
 #name "Spy (Fate)"
 #descr "The female spy that was active on the hidden side of the world. She does not conceal her presence, but masks her presence so no one will feel like she's an enemy."
 #clearspec
@@ -4275,10 +4304,11 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 -- Zayed the Base
 #newmonster 5725
 #copystats 3462
-#spr1 "Assassin Faction/thebase.png"
+#spr1 "Assassin_Faction/thebase.png"
 #name "Base"
 #descr "Every legend of the Hashashin begins with someone like the Base. He is not the swiftest blade nor the cruelest, and he has no secret art to boast of. He is simply the one who learned every lesson of the mountain and never forgot any of them."
 #clearspec
+#holy
 #stealthy 20
 #assassin
 #patience 1
@@ -4292,7 +4322,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 #clearmagic
 #magicskill 0 2
 #magicskill 5 1
-#clearweapon
+#clearweapons
 #weapon 1
 #drawsize -40
 #end
@@ -4302,7 +4332,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 -- Makule the Quick
 #newmonster 5726
 #copystats 3469
-#spr1 "Assassin Faction/thequick.png"
+#spr1 "Assassin_Faction/thequick.png"
 #name "Quick"
 #descr "Among the Hashashin, speed is a form of mercy. The Quick crosses a crowded hall unseen and is gone before the first cry is raised. His mastery of air magic allows him to fly towards the enemy. Due to his self-modification, he is considered a magical being."
 #clearspec
@@ -4331,7 +4361,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 -- Gozul the Strong
 #newmonster 5723
 #copystats 3472
-#spr1 "Assassin Faction/Gozul the Strong.png"
+#spr1 "Assassin_Faction/Gozul_the_Strong.png"
 #name "Strong"
 #descr "A fearsome Hassan known for his monstrous strength and unnatural arm. A master of close-quarters combat and magic, he uses his strange limb to overpower and slaughter his victims with brutal efficiency. Due to his self-modification, he is considered a magical being."
 #str 23
@@ -4360,7 +4390,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 -- False Servant Assassin
 #newmonster 5724
 #copystats 3465
-#spr1 "Assassin Faction/False_servantAs.png"
+#spr1 "Assassin_Faction/False_servantAs.png"
 #name "False Servant Assassin"
 #descr "An imperfectly summoned high-tier Servant possessing immense divine affinity over Fire, Air, Death, Earth, and Glamour magic. Due to his self-modification, he is considered a magical being."
 #clearspec
@@ -4397,7 +4427,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 -- Grim Crow
 #newmonster 5733
 #copystats 239
-#spr1 "Assassin Faction/crow.png"
+#spr1 "Assassin_Faction/crow.png"
 #name "Grim Crow"
 #descr "The Hashashin raise the Grim Crow in the high cliffs above the mountain fortress, where it learns to carry a message, mark a victim, and keep silent about both. Black as a shut window and patient as a vulture, it watches a target for days from a rooftop or a tree."
 #unseen
@@ -4409,7 +4439,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 -- Slaughter Hunter
 #newmonster 5722
 #copystats 3458
-#spr1 "Assassin Faction/Oprichniki.png"
+#spr1 "Assassin_Faction/Oprichniki.png"
 #name "Slaughter Hunter"
 #descr "Slaughter Hunters are the hidden enforcers of the Assassin Faction, tasked with silencing those who threaten the order. Trained to stalk their prey without mercy, they operate from the shadows as manipulators, and executioners."
 #clearspec
@@ -4432,7 +4462,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 -- Atrocious Officer
 #newmonster 5732
 #copystats 3463
-#spr1 "Assassin Faction/torturer.png"
+#spr1 "Assassin_Faction/torturer.png"
 #name "Torturer"
 #descr "In the mountain fortress of the Old Man, there is a chamber where no cry is ever heard. The Torturer works there. Patient and soft-spoken, they treats pain as a craft, and they wants their prisoners talking, not dead. A man questioned by the Order has no secret left, and the dagger that follows is only a formality."
 #clearspec
@@ -4440,7 +4470,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 #unseen
 #undead
 #darkvision 50
-#clearweapon
+#clearweapons
 #weapon 623
 #cleararmor
 #armor 202
@@ -4453,7 +4483,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 -- Soul Eater
 #newmonster 5727
 #copystats 1349
-#spr1 "Assassin Faction/SoulEater.png"
+#spr1 "Assassin_Faction/SoulEater.png"
 #name "Soul Eater"
 #descr "Soul Eaters are unseen predators that drift between the world of the living and the dead. Invisible to ordinary eyes, they stalk their prey in silence before tearing away the victim's soul, leaving nothing behind but a lifeless shell. Few can perceive them, and fewer still survive their attack."
 #size 7
@@ -4477,7 +4507,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 -- Massive Ghost
 #newmonster 5728
 #copystats 2853
-#spr1 "Assassin Faction/massiveghost.png"
+#spr1 "Assassin_Faction/massiveghost.png"
 #name "Massive Ghost"
 #descr "Massive Ghosts are enormous spirits summoned to serve as silent executioners. Despite their immense size, they drift unseen through the darkness, stalking their prey before striking with terrifying force. Those marked for death rarely realize their assassin has arrived until it is far too late."
 #clearweapons
@@ -4493,7 +4523,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 -- Shadow Servant Assassin
 #newmonster 5729
 #copystats 505
-#spr1 "Assassin Faction/Shadow_servantAs.png"
+#spr1 "Assassin_Faction/Shadow_servantAs.png"
 #name "Shadow Servant Assassin"
 #descr "A sacred Heroic Spirit vessel summoned from the dark Grail waters with terrifying physical stats."
 #holy
@@ -4522,7 +4552,7 @@ But the other 18 Hassans and the other members of the cult don't know his true i
 -- Monster 5734
 #newmonster 5734
 #copystats 505
-#spr1 "Assassin Faction/jingke.png"
+#spr1 "Assassin_Faction/jingke.png"
 #name "You Xia"
 #fixedname "Jing Ke"
 #descr "...Ten steps left, I'll make sure to kill you.
@@ -4559,7 +4589,7 @@ If she hadn't been stopped, she may have rewritten the entire history of China."
 -- Monster 5735
 #newmonster 5735
 #copystats 505
-#spr1 "Assassin Faction/charlotte.png"
+#spr1 "Assassin_Faction/charlotte.png"
 #name "Angel of Assassination"
 #fixedname "Charlotte Corday"
 #descr "Charlotte Corday was the woman who assassinated the prominent leader of the Jacobins, Jean-Paul Marat, during the French Revolution.
@@ -4569,6 +4599,7 @@ Her lovely appearance, paired with the fact that she planned and executed the as
 #assassin
 #patience 5
 #lucky
+#holy
 #maxage 500
 #female
 #clearmagic
@@ -4594,7 +4625,7 @@ Her lovely appearance, paired with the fact that she planned and executed the as
 -- Monster 5736
 #newmonster 5736
 #copystats 505
-#spr1 "Assassin Faction/shiki.png"
+#spr1 "Assassin_Faction/shiki.png"
 #name "Emptiness"
 #fixedname "Ryougi Shiki"
 #descr "A girl seen in the Irregular Singularity, Boundary Formula.
@@ -4853,7 +4884,7 @@ Priests: Weak."
 
 #newitem
 #name "Nemean Lion's Hide"
-#spr "Berserker Faction/pelt.png"
+#spr "Berserker_Faction/pelt.png"
 #descr "The Pelt of the Divine Beast is the pelt of the Nemean Lion, obtained by Heracles after exterminating the beast during his First Labor. The beast's skin, through an arduous method, was worked by Heracles into the form of a long, decorated cloth with a distinct pattern."
 #unique
 #restricted "Berserker Faction"
@@ -4919,7 +4950,7 @@ Priests: Weak."
 -- Immortal Great Hero
 #newmonster 5740
 #copystats 500
-#spr1 "Berserker Faction/heracles.png"
+#spr1 "Berserker_Faction/heracles.png"
 #name "Immortal Great Hero"
 #fixedname "Heracles"
 #descr "A demigod hero born from the union of Zeus, King of the Gods, and a human girl. A superhuman who took on challenges as a result of his feud with the goddess Hera, and was able to overcome them all. He is naturally not a mage, but he is currently supported by the homunculi of the Einzbern family."
@@ -4963,7 +4994,7 @@ Priests: Weak."
 -- Grand Berserker
 #newmonster 5741
 #copystats 500
-#spr1 "Berserker Faction/Grand_Berserker.png"
+#spr1 "Berserker_Faction/Grand_Berserker.png"
 #name "Grand Berserker"
 #fixedname "Heracles Ichor"
 #descr "A demigod hero born from the union of Zeus, King of the Gods, and a human girl. A superhuman who took on challenges as a result of his feud with the goddess Hera, and was able to overcome them all. Now that he is in a Grand Servant container, his physical stats have become overwhelmingly strong."
@@ -5006,7 +5037,7 @@ Priests: Weak."
 -- Queen of the Fay
 #newmonster 5742
 #copystats 505
-#spr1 "Berserker Faction/morgan.png"
+#spr1 "Berserker_Faction/morgan.png"
 #name "Queen of the Fay"
 #fixedname "Morgan"
 #descr "Old English faerie lore tells of Morgan as a benevolent faerie of the lake, which was later adapted into Arthurian legends as a villainess opposing King Arthur. On the other hand, she is conflated with the faerie Viviane, who bestowed the sacred sword upon King Arthur and guarded him after his death."
@@ -5051,7 +5082,7 @@ Priests: Weak."
 -- Galatea
 #newmonster 5751	
 #copystats 1846
-#spr1 "Berserker Faction/galatea.png"
+#spr1 "Berserker_Faction/galatea.png"
 #name "Pygmalion’s Statue"
 #fixedname "Galatea"
 #descr "Galatea is a central figure in the Greek myth of Pygmalion, the king of Cyprus and a master sculptor. Unmarried and dissatisfied with the women in his country, Pygmalion sculpted his own ideal woman from ivory and fell in love with his creation. He clothed the statue in finery and jewels, embraced it, and even kissed it as if it were his lover.
@@ -5105,7 +5136,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 -- Wandering Killer
 #newmonster 5743
 #copystats 3343
-#spr1 "Berserker Faction/cutthroat.png"
+#spr1 "Berserker_Faction/cutthroat.png"
 #name "Wandering Killer"
 #descr "A murderous Berserker who lives only for the thrill of the kill. Cutthroat abandons all concern for his own safety once battle begins, sacrificing defense for a terrifying surge of killing instinct. His bloodlust sharpens his attacks to a lethal edge, allowing him to tear through vulnerable commanders and elite warriors with astonishing speed."
 #clearmagic
@@ -5132,7 +5163,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 -- Einzbern Homunculus
 #newmonster 5744
 #copystats 731
-#spr1 "Berserker Faction/iris.png"
+#spr1 "Berserker_Faction/iris.png"
 #name "Einzbern Homunculus"
 #descr "An artificial human created through generations of Einzbern alchemy. This homunculus possesses little of the physical prowess of a true warrior but was designed to serve as a vessel and support for powerful familiars. Its body can withstand the immense magical strain produced by a Berserker's violent nature."
 #clearspec
@@ -5155,7 +5186,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 -- False Servant Berserker
 #newmonster 5745
 #copystats 505
-#spr1 "Berserker Faction/False_servantB.png"
+#spr1 "Berserker_Faction/False_servantB.png"
 #name "False Servant Berserker"
 #descr "An imperfectly summoned high-tier Servant possessing immense divine affinity over Blood, and some skill in Water, and Earth."
 #holy
@@ -5189,7 +5220,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 -- Monster 5752
 #newmonster 5752
 #copystats 1276
-#spr1 "Berserker Faction/cursedoni.png"
+#spr1 "Berserker_Faction/cursedoni.png"
 #name "Cursed Oni"
 #descr "Once a warrior, now a horned thing that remembers only the fight. The Cursed Oni carries a curse so old that its name has been forgotten, and it answers only to rage. Chains of broken oaths hang from his wrists, and he laughs when he is struck. Soldiers who stand near him learn to step back. Those who do not seldom have the chance to learn anything else."
 #clearspec
@@ -5218,7 +5249,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 -- Ghoul
 #newmonster 5746
 #copystats 1020
-#spr1 "Berserker Faction/ghoul.png"
+#spr1 "Berserker_Faction/ghoul.png"
 #name "Ghoul (Fate)"
 #descr "Ghouls are what is left of men who died hungry and angry, and could not let go of either. They do not fight with skill or fear. They fight with a mad, howling frenzy, hurling themselves at the enemy until nothing is left to tear. Pain means nothing to them. Even a ghoul with a broken body will keep clawing at the living."
 #clearspec
@@ -5242,7 +5273,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 -- Golem
 #newmonster 5747
 #copystats 542
-#spr1 "Berserker Faction/golem.png"
+#spr1 "Berserker_Faction/golem.png"
 #name "Golem (Fate)"
 #descr "Carved from ancient stone and animated by raw magical fury, these golems know neither fear nor restraint. Once unleashed, they charge relentlessly into battle, smashing anything in their path until nothing remains."
 #mapmove 16
@@ -5266,7 +5297,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 -- Berserker Elite
 #newmonster 5748
 #copystats 219
-#spr1 "Berserker Faction/Berserker Elite.png"
+#spr1 "Berserker_Faction/Berserker_Elite.png"
 #name "Berserker Elite"
 #descr "Heavily armored shock troops wielding massive axes to break enemy formations."
 #gcost 30
@@ -5290,7 +5321,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 -- Bull of King Minos
 #newmonster 5749
 #copystats 540
-#spr1 "Berserker Faction/minotaur.png"
+#spr1 "Berserker_Faction/minotaur.png"
 #name "Bull of King Minos"
 #descr "An incomplete summoning of Asterios. A mythical beast from birth, he has a man's body and a bull's head. Minos, confused by what to do with him, commanded the renowned craftsman Daedalus to create a maze he can never escape from: a Labyrinth."
 #undisciplined
@@ -5320,7 +5351,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 -- Shadow Servant Berserker
 #newmonster 5750
 #copystats 505
-#spr1 "Berserker Faction/Shadow_servantB.png"
+#spr1 "Berserker_Faction/Shadow_servantB.png"
 #name "Shadow Servant Berserker"
 #descr "A sacred Heroic Spirit vessel summoned from the dark Grail waters with terrifying physical stats."
 #holy
@@ -5347,7 +5378,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 -- Colossal Monster
 #newmonster 5753
 #copystats 1358
-#spr1 "Berserker Faction/monster.png"
+#spr1 "Berserker_Faction/monster.png"
 #name "Colossal Monster"
 #descr "No one remembers what the Colossal Monster was before the madness took it. It is taller than a doorway and broader than a wagon, and it moves with the slow certainty of a landslide. It does not think, it does not tire, and it does not stop. Walls are an inconvenience. Soldiers are a smaller one. Where it passes, the ground is left torn and the silence is complete."
 #clearspec
@@ -5371,7 +5402,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 -- Dead Soul
 #newmonster 5754
 #copystats 2352
-#spr1 "Berserker Faction/dead soul.png"
+#spr1 "Berserker_Faction/dead_soul.png"
 #name "Dead Soul"
 #descr "The Dead Soul died long ago, but no one told the rage. Something still stands where a warrior fell, and it fights with the grim fury of a man who has nothing left to lose. It feels no pain, fears no wound and does not seem to know the battle is over. Those who cut it down are often surprised to see it rise again."
 #clearspec
@@ -5391,7 +5422,7 @@ In time, Pygmalion came to wish his sculpture was in fact a real woman. Aphrodit
 -- Monster 5755
 #newmonster 5755
 #copystats 505
-#spr1 "Berserker Faction/lancelot.png"
+#spr1 "Berserker_Faction/lancelot.png"
 #name "Knight of the Lake"
 #fixedname "Lancelot"
 #descr "The Knight of the Lake is said to have been the strongest of the Knights of the Round Table.
@@ -5427,7 +5458,7 @@ As his adulterous romance with Queen Guinevere led Camelot to ruin, he is truly 
 -- Monster 5756
 #newmonster 5756
 #copystats 3254
-#spr1 "Berserker Faction/vlad.png"
+#spr1 "Berserker_Faction/vlad.png"
 #name "Dracula"
 #fixedname "Vlad III"
 #descr "Vlad III was the king of Romania, and a hero. He usually is summoned as a Lancer, but in this Holy Grail War he is a Berserker. An incarnation of the disaster that relentlessly uses the powers of the vampire."
@@ -5454,7 +5485,7 @@ As his adulterous romance with Queen Guinevere led Camelot to ruin, he is truly 
 -- Monster 5757
 #newmonster 5757
 #copystats 505
-#spr1 "Berserker Faction/cu.png"
+#spr1 "Berserker_Faction/cu.png"
 #name "Hound of Culann"
 #fixedname "Cú Chulainn (Alter)"
 #descr "The legendary warrior from the Ulster Cycle of Celtic Mythology.
@@ -5776,7 +5807,7 @@ Priests: Weak."
 
 #newmonster 5760
 #copystats 505
-#spr1 "Extra1 Faction/angra.png"
+#spr1 "Extra1_Faction/angra.png"
 #name "World's Evil"
 #fixedname "Angra Mainyu"
 #descr "This Servant shares his name with the king of destructive spirits in Zoroastrianism, the world's oldest religion with a dualistic cosmology. Whether he is the real Aŋra Mainiiu is up to his Master to decide.
@@ -5820,7 +5851,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 -- Jeanne d'Arc
 #newmonster 5761
 #copystats 505
-#spr1 "Extra1 Faction/jeanne.png"
+#spr1 "Extra1_Faction/jeanne.png"
 #name "Holy Maiden of Salvation"
 #fixedname "Jeanne d'Arc"
 #descr "The world's most renowned saint. She left her homeland at age 17, and in the two short years before she was burned to death at age 19, she engraved her name in history. She is the saint who saved France, and after a miraculous rise to power, she was shamed and met a tragic end."
@@ -5828,6 +5859,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 #size 3
 #inspirational 1
 #dompower 1
+#holy
 #clearmagic
 #magicskill 0 1
 #magicskill 6 1
@@ -5860,7 +5892,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 -- Mashu
 #newmonster 5762
 #copystats 505
-#spr1 "Extra1 Faction/mashu.png"
+#spr1 "Extra1_Faction/mashu.png"
 #name "Shielder Paladin"
 #fixedname "Mash Kyrielight"
 #descr "Chaldea’s holy knight. She is currently using the Ortenaus Exoskeleton, a powered exoskeleton system designed to supplement Demi-Servants. The Ortenaus' armaments include limited armor, a visor and a shield. It is designed to be fireproof and can withstand extreme heat reasonably well, but being submerged in lava is noted to be beyond its limitations."
@@ -5903,7 +5935,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 -- Johanna
 #newmonster 5763
 #copystats 505
-#spr1 "Extra1 Faction/johanna.png"
+#spr1 "Extra1_Faction/johanna.png"
 #name "Saintess"
 #descr "A devout holy woman revered for her unwavering faith and compassion. Saintesses serve the Ruler faction as spiritual leaders, tending to the faithful and guiding armies through prayer and divine inspiration. Though not trained primarily for combat, their presence on the battlefield brings courage to allies and the blessings of the divine to those under their protection."
 #holy
@@ -5922,7 +5954,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 -- Gorgon
 #newmonster 5764
 #copystats 138
-#spr1 "Extra1 Faction/gorgon.png"
+#spr1 "Extra1_Faction/gorgon.png"
 #name "Composite Gorgon"
 #descr "A monstrous Avenger-class Heroic Spirit born from the legend of Medusa. Consumed by resentment toward the gods and humanity, the Gorgon manifests as a towering beast whose presence inspires terror in all who face her. Her hatred grants her immense physical strength and supernatural resilience, while her cursed gaze can turn the living to stone. She exists not as a protector or hero, but as the embodiment of vengeance itself."
 #dompower -2
@@ -5940,7 +5972,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 -- Metatron
 #newmonster 5765
 #copystats 465
-#spr1 "Extra1 Faction/metatron.png"
+#spr1 "Extra1_Faction/metatron.png"
 #name "Metatron"
 #descr "Metatron is a high-ranking angel, said to have been the result of the transformation of Enoch, of the seventh generation after Adam."
 #size 3
@@ -5953,7 +5985,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 -- John Lackland
 #newmonster 5766
 #copystats 3959
-#spr1 "Extra1 Faction/lackland.png"
+#spr1 "Extra1_Faction/lackland.png"
 #name "Landless King"
 #descr "An Avenger-class pseudo Heroic Spirit embodying the resentment of kings hated by history, weak and treacherous kings who lost much of their lands and the respect of their people. Driven by bitterness toward those who condemned them and the legacy they could never escape, they returns as an embodiment of spite and grievance. Cunning and vindictive, they turns their failures into hatred, wielding their resentment as a weapon against those who would dare to stand above them."
 #size 3
@@ -5977,7 +6009,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 -- Shirou
 #newmonster 5767
 #copystats 222
-#spr1 "Extra1 Faction/shirou.png"
+#spr1 "Extra1_Faction/shirou.png"
 #name "Executor"
 #descr "The Executors are the inquisitors of the Holy Church established by the 120 Cardinals that work under the Pope. They are not charged with the purpose of Devil exorcism, instead they are tasked with annihilating evil Spirits, Demons, magi, Dead Apostles, and other heretical beings. As such they are closer to professional killers rather than Priests. They are the Church's most powerful unit."
 #size 3
@@ -6006,7 +6038,7 @@ In every sense, he is the weakest Servant. However, this is not a typical Holy G
 -- Sherlock
 #newmonster 5775
 #copystats 505
-#spr1 "Extra1 Faction/sherlock.png"
+#spr1 "Extra1_Faction/sherlock.png"
 #name "Great Detective"
 #descr "A legendary detective summoned through Chaldea's bonds, possessing a Saint Graph aligned with the Ruler class. With an unparalleled mind for deduction, he observes the battlefield as though it were the scene of a mystery, unraveling enemy tactics and exposing even the most carefully hidden truths. Though he carries no conventional allegiance, his connection to Chaldea allows him to answer the Shielders' call, standing as an impartial guardian and investigator amid the chaos of war.
 
@@ -6040,7 +6072,7 @@ He summons 2 spheres that acts as communion slaves at the start of battle."
 -- Galahad
 #newmonster 5768
 #copystats 505
-#spr1 "Extra1 Faction/galahad.png"
+#spr1 "Extra1_Faction/galahad.png"
 #name "Shielder"
 #descr "A basic Shielder trained to protect their allies rather than destroy their enemies. Equipped with a massive shield and heavy armor, they form an immovable defensive line capable of weathering attacks that would break lesser soldiers."
 #bodyguard 4
@@ -6053,7 +6085,7 @@ He summons 2 spheres that acts as communion slaves at the start of battle."
 -- moss
 #newmonster 5769
 #copystats 677
-#spr1 "Extra1 Faction/moss.png"
+#spr1 "Extra1_Faction/moss.png"
 #name "Calamity Spirit"
 #descr "An Avenger-class spirit born from the lingering hatred of the dead. Driven by resentment rather than honor or justice, it exists solely to punish those responsible for its suffering. Its presence feeds upon anger and despair, growing stronger as hatred spreads across the battlefield."
 #gcost 25
@@ -6063,7 +6095,7 @@ He summons 2 spheres that acts as communion slaves at the start of battle."
 --dragon
 #newmonster 5770
 #copystats 3641
-#spr1 "Extra1 Faction/dragon.png"
+#spr1 "Extra1_Faction/dragon.png"
 #name "Calamity Dragon"
 #descr "An ancient dragon twisted by the hatred of those who sought its destruction. Rather than fading into legend, its resentment gave rise to an Avenger-class spirit, transforming it into a living embodiment of wrath and vengeance. While it is weaker than when it was alive, its immense strength and devastating breath weapon still make it a terrifying presence on the battlefield."
 #clearspec
@@ -6082,7 +6114,7 @@ He summons 2 spheres that acts as communion slaves at the start of battle."
 -- lesser angel
 #newmonster 5771
 #copystats 3964
-#spr1 "Extra1 Faction/lesser angel.png"
+#spr1 "Extra1_Faction/lesser_angel.png"
 #name "Arkhe"
 #descr "A lesser celestial being summoned to serve the Ruler faction. Though far removed from the might of true angels, it possesses an unwavering sense of duty and a natural affinity for divine magic."
 #clearspec
@@ -6101,7 +6133,7 @@ He summons 2 spheres that acts as communion slaves at the start of battle."
 -- Medium Angel
 #newmonster 5772
 #copystats 3870
-#spr1 "Extra1 Faction/medium angel.png"
+#spr1 "Extra1_Faction/medium_angel.png"
 #name "Kyriotes"
 #descr "A greater celestial servant entrusted with protecting the faithful and carrying out the will of the Ruler faction. Stronger and more capable than a Lesser Angel, it possesses considerable divine power. They serve as battlefield guardians and enforcers, bringing both martial strength to the forces of their masters."
 #dompower 1
@@ -6118,7 +6150,7 @@ He summons 2 spheres that acts as communion slaves at the start of battle."
 -- Greater Angel
 #newmonster 5773
 #copystats 505
-#spr1 "Extra1 Faction/greater angel.png"
+#spr1 "Extra1_Faction/greater_angel.png"
 #name "Seraphim"
 #descr "A powerful celestial servant entrusted with carrying out the highest commands of the Ruler faction. They possess immense divine power, exceptional martial ability, and an unwavering devotion to their sacred duty. They descend upon the battlefield as living instruments of divine judgment."
 #clearspec
@@ -6152,7 +6184,7 @@ He summons 2 spheres that acts as communion slaves at the start of battle."
 -- Sand Worm
 #newmonster 5774
 #copystats 2526
-#spr1 "Extra1 Faction/sand worm.png"
+#spr1 "Extra1_Faction/sand_worm.png"
 #name "Forsaken Sands Worm"
 #descr "An enormous sand worm born from the accumulated hatred of those who perished beneath the desert wastes. It burrows beneath the earth without leaving a trace, striking from below and dragging entire groups of soldiers into the depths. Its body is sustained by resentment and countless forgotten deaths, allowing it to endure wounds that should destroy any mortal beast."
 #clearspec
@@ -6167,7 +6199,7 @@ He summons 2 spheres that acts as communion slaves at the start of battle."
 -- Leonidas
 #newmonster 5776
 #copystats 505
-#spr1 "Extra1 Faction/leonidas.png"
+#spr1 "Extra1_Faction/leonidas.png"
 #name "Spartan Defender"
 #descr "A warrior who carries only a fragment of a legendary Spartan who stood in the Hot Gates at Thermopylae. Though he lacks the name and full Saint Graph of a true Heroic Spirit, he remembers the last stand of the Three Hundred. He locks his shield in the phalanx, plants his spear, and does not retreat. Raised on the agoge and bound by the Spartan creed of victory or death, he holds the line against any number of enemies, and his comrades fight harder for it."
 #clearspec
@@ -6188,7 +6220,7 @@ He summons 2 spheres that acts as communion slaves at the start of battle."
 -- Monster 5777
 #newmonster 5777
 #copystats 505
-#spr1 "Extra1 Faction/dantes.png"
+#spr1 "Extra1_Faction/dantes.png"
 #name "Count of Monte Cristo"
 #fixedname "Edmond Dantes"
 #descr "The world's most well known seeker of vengeance.
@@ -6225,7 +6257,7 @@ There he exacted a terrible revenge upon the city's most influential people who 
 -- Monster 5778
 #newmonster 5778
 #copystats 505
-#spr1 "Extra1 Faction/qinShiHuang.png"
+#spr1 "Extra1_Faction/qinShiHuang.png"
 #name "First Emperor"
 #fixedname "Ying Zheng"
 #descr "Yíng Zhèng, otherwise known as Qin Shi Huang. The first emperor of China, who unified the nation in 221 BC. This True Body is Qin Shi Huang of the Chinese Lostbelt.
@@ -6242,6 +6274,7 @@ Wielding absolute authority through a completely centralized government, the emp
 #expertleader
 #expertmagicleader
 #latehero 20
+#holy
 #maxage 500
 #clearmagic
 #magicskill 0 1
@@ -6268,7 +6301,7 @@ Wielding absolute authority through a completely centralized government, the emp
 -- Monster 5779
 #newmonster 5779
 #copystats 862
-#spr1 "Extra1 Faction/arc.png"
+#spr1 "Extra1_Faction/arc.png"
 #name "Princess of the True Ancestors"
 #fixedname "Arcueid Brunestud"
 #descr "In the world of magecraft, she is a form of life known as an Ultimate One. At times, she has been a terrifying overlord of all vampires, at times a vampire herself bounding about like a rabbit on the moon, and at times a sheltered princess who slipped in unannounced!"
@@ -6503,7 +6536,7 @@ Priests: Strong"
 
 #newmonster 5780
 #copystats 505
-#spr1 "Extra2 Faction/tiamat.png"
+#spr1 "Extra2_Faction/tiamat.png"
 #name "Alter Ego of Tiamat"
 #fixedname "Larva"
 #descr "The Beast of Creation has manifested in her juvenile form.
@@ -6542,7 +6575,7 @@ Tiamat created a clone of herself, chosing to reset her own development and send
 -- ORT
 #newmonster 5781
 #copystats 505
-#spr1 "Extra2 Faction/foreigner.png"
+#spr1 "Extra2_Faction/foreigner.png"
 #name "Archetype ORT"
 #fixedname "One Radiant Thing"
 #descr "ORT is an alien lifeform that landed on Earth before the Common Era.
@@ -6590,7 +6623,7 @@ It was known as a being that killed all who approached it instantly, no magus st
 -- ORT
 #newmonster 5782
 #copystats 657
-#spr1 "Extra2 Faction/ort.png"
+#spr1 "Extra2_Faction/ort.png"
 #name "Type Oort Cloud"
 #fixedname "Ort"
 #descr "ORT is an alien lifeform that landed on Earth before the Common Era.
@@ -6642,7 +6675,7 @@ It was known as a being that killed all who approached it instantly, no magus st
 -- Alessandro
 #newmonster 5783
 #copystats 505
-#spr1 "Extra2 Faction/alessandro.png"
+#spr1 "Extra2_Faction/alessandro.png"
 #name "Quack of Quacks"
 #fixedname "Alessandro di Cagliostro"
 #descr "A mysterious but legendary figure of 18th-century Europe. He may have been a great mage who operated in the shadows of French high society on the eve of the Revolution, or perhaps an unrivalled con artist.
@@ -6687,14 +6720,14 @@ His flames are phantoms, illusions which attack the mind. Their effectiveness is
 -- Goetia
 #newmonster 5784
 #copystats 120
-#spr1 "Extra2 Faction/goetia.png"
+#spr1 "Extra2_Faction/goetia.png"
 #name "Beast of Pity"
 #fixedname "Goetia"
 #descr "A Beast who calls himself the King of Demon Gods.
 He possesses a sense of omnipotence which commands all the laws of the earth and the heavens, and holds a hatred so great it is as if he despises all of mankind. He wears ten rings, one on each of his fingers, but the left middle ring is a replica.
 He has a terrifying but logical personality. However, since he is an amalgamation of the 72 Demon Gods, he also has 72 personalities and natures. He is both one and a colony, and so when he talks with others, the Demon God most similar to that person appears on the surface. This is why Goetia's disposition has been described as a mirror.
 He was more than capable of becoming a king that could rule over man. But because of his omnipotence, he could not understand human nature, and because he was immortal he was not able to reach an answer. Thus, he was never able to become the king of man.
-He is one of the Seven Evils of Humanity, and the Beast that possesses the principle of "pity."
+He is one of the Seven Evils of Humanity, and the Beast that possesses the principle of 'pity.'
 The arrogance of man taking pity on another and becoming disappointed.
 Such is the bestial nature of Goetia."
 #clearspec
@@ -6733,7 +6766,7 @@ Such is the bestial nature of Goetia."
 -- Odysseus Alter
 #newmonster 5785
 #copystats 505
-#spr1 "Extra2 Faction/odysseusA.png"
+#spr1 "Extra2_Faction/odysseusA.png"
 #name "Alter Ego of a Minor God"
 #descr "An Alter Ego born from the divided aspect of a minor deity, given form as an independent spirit. Though only a fragment of a greater god's existence, it retains a portion of divine authority and supernatural power. Detached from the will of its original self, it follows its own desires and acts as a strange, imperfect reflection of the deity from which it was born."
 #holy
@@ -6756,7 +6789,7 @@ Such is the bestial nature of Goetia."
 -- Alraune
 #newmonster 5786
 #copystats 711
-#spr1 "Extra2 Faction/Alraune.png"
+#spr1 "Extra2_Faction/Alraune.png"
 #name "Alraune"
 #descr "A mysterious Foreigner-class Heroic Spirit taking the form of a beautiful yet monstrous plant. Alraune appears as an alluring humanoid flower, concealing a predatory nature beneath her elegant appearance. Her body is sustained by unnatural powers from beyond the known world, allowing her to manipulate plants and ensnare those who wander too close. Neither fully human nor truly a creature of this world, she is an existence that blurs the boundary between nature and the unknown."
 #clearspec
@@ -6782,7 +6815,7 @@ Such is the bestial nature of Goetia."
 -- Oberon
 #newmonster 5787
 #copystats 627
-#spr1 "Extra2 Faction/Oberon.png"
+#spr1 "Extra2_Faction/Oberon.png"
 #name "Faerie"
 #descr "A mysterious fairy who could use magic which granted all types of wishes. Or so he says..."
 #clearspec
@@ -6807,7 +6840,7 @@ Such is the bestial nature of Goetia."
 -- Kama
 #newmonster 5788
 #copystats 1650
-#spr1 "Extra2 Faction/Kama.png"
+#spr1 "Extra2_Faction/Kama.png"
 #name "Fragment of Lust"
 #descr "A fragment of the Beast of Lust who is the embodiment of loving others by directing love outward toward all mankind to drain the universe.
 
@@ -6833,7 +6866,7 @@ In other words, she exists infinitely within the universe that is herself."
 -- Doman
 #newmonster 5789
 #copystats 505
-#spr1 "Extra2 Faction/doman.png"
+#spr1 "Extra2_Faction/doman.png"
 #name "Onmyouji"
 #descr "An Alter Ego formed from the divided spiritual aspect of an ancient Onmyouji. A master of Yin-Yang divination, esoteric rituals, and spirit summoning, this existence possesses knowledge far beyond that of ordinary practitioners. With eyes like polished obsidian, he wears a perfectly sadistic smile. This demon in the form of a man, ever beautiful to all who see him, boasts a ferocious body able to tear his foes apart bare-handed if he must."
 #str 17
@@ -6850,7 +6883,7 @@ In other words, she exists infinitely within the universe that is herself."
 -- mask
 #newmonster 5790
 #copystats 1437
-#spr1 "Extra2 Faction/mask.png"
+#spr1 "Extra2_Faction/mask.png"
 #name "Mask of Calavera"
 #descr "An Alter Ego born from the spirit of the Calavera, a symbolic figure of death and remembrance. Wearing a decorated skull mask and embodying the boundary between life and death, this mysterious existence carries the traditions, sorrow, and celebration of those who came before. Neither wholly human nor spirit, the Mask of Calavera walks between worlds, turning death into both a source of power and a reminder of the lives that must never be forgotten."
 #clearspec
@@ -6880,7 +6913,7 @@ In other words, she exists infinitely within the universe that is herself."
 --Tree Seed
 #newmonster 5791
 #copystats 313
-#spr1 "Extra2 Faction/seed.png"
+#spr1 "Extra2_Faction/seed.png"
 #name "Cosmic Tree Seed"
 #descr "A strange seed fallen from a cosmic tree that does not belong to this world. The seed contains an impossible amount of life and energy from beyond the stars. It can be manipulated by a skilled mage somewhat but it mostly acts on instincts. What will eventually emerge from the seed is unknown, but even this dormant fragment carries the power of something vast and alien."
 #clearspec
@@ -6902,7 +6935,7 @@ In other words, she exists infinitely within the universe that is herself."
 -- star
 #newmonster 5792
 #copystats 527
-#spr1 "Extra2 Faction/star.png"
+#spr1 "Extra2_Faction/star.png"
 #name "Shiny Star"
 #descr "A strange star-shaped entity touched by an existence from beyond the boundaries of the known world. Its radiant body shines with an unnatural brilliance, casting light that seems to come from somewhere beyond the stars themselves. Though small and seemingly harmless, the Shiny Star possesses a mysterious connection to the cosmos, marking it as an existence fundamentally alien to the world it inhabits."
 #clearspec
@@ -6925,7 +6958,7 @@ In other words, she exists infinitely within the universe that is herself."
 -- Ash-Clad human
 #newmonster 5793
 #copystats 1310
-#spr1 "Extra2 Faction/ashcladH.png"
+#spr1 "Extra2_Faction/ashcladH.png"
 #name "Ash-Clad"
 #descr "A mysterious Pretender-class existence who conceals their true nature beneath the appearance of an ordinary human. Their body is covered in strange ash, remnants of an unknown curse or ancient power that binds their human and beastly forms together. When the restraints of their human guise are cast aside, they transform into a fearsome beast, unleashing the monstrous power hidden within. Neither fully human nor wholly beast, the Ash-Clad exists between two forms, shifting between them as the situation demands."
 #clearspec
@@ -6941,7 +6974,7 @@ In other words, she exists infinitely within the universe that is herself."
 -- Ash-Clad beast
 #newmonster 5794
 #copystats 1651
-#spr1 "Extra2 Faction/ashcladB.png"
+#spr1 "Extra2_Faction/ashcladB.png"
 #name "Ash-Clad Beast"
 #descr "A mysterious Pretender-class existence who conceals their true nature beneath the appearance of an ordinary human. Their body is covered in strange ash, remnants of an unknown curse or ancient power that binds their human and beastly forms together. When the restraints of their human guise are cast aside, they transform into a fearsome beast, unleashing the monstrous power hidden within. Neither fully human nor wholly beast, the Ash-Clad exists between two forms, shifting between them as the situation demands."
 #clearspec
@@ -6957,7 +6990,7 @@ In other words, she exists infinitely within the universe that is herself."
 -- Nurarihyon
 #newmonster 5795
 #copystats 845
-#spr1 "Extra2 Faction/Nurarihyon.png"
+#spr1 "Extra2_Faction/Nurarihyon.png"
 #name "Nurarihyon"
 #descr "A terrifying Pretender-class Great Colossal Monster said to embody the distorted legend of the Nurarihyon. Towering over the battlefield, it possesses overwhelming strength, immense endurance, and a supernatural presence that inspires fear in all who behold it. Its true nature is impossible to discern, hidden behind an eerie and enigmatic form that seems to defy the boundaries between man and monster. Such a powerful existence cannot be called upon in great numbers, and only one may be recruited each turn."
 #clearspec
@@ -6977,8 +7010,8 @@ In other words, she exists infinitely within the universe that is herself."
 -- Bel Lahmu
 #newmonster 5796
 #copystats 2176
-#spr1 "Extra2 Faction/bel lahmu.png"
-#spr2 "Extra2 Faction/bel lahmu2.png"
+#spr1 "Extra2_Faction/bel_lahmu.png"
+#spr2 "Extra2_Faction/bel_lahmu2.png"
 #name "Bel Lahmu"
 #descr "Laḫmu are a species of New Humanity spawned as the children of Tiamat. Within mythology, they are known as the first divinity birthed by Tiamat, their name meaning mud. Bel Laḫmu are an advanced form of Laḫmu beyond their larval stage, developing wings, they are more specialized for flying. They possess Magic Cores, emitting immense amounts of Magical Energy. Their Saint Graph has now evolved, becoming a beast of humanity."
 #size 6
@@ -7007,7 +7040,7 @@ In other words, she exists infinitely within the universe that is herself."
 -- Monster 5797
 #newmonster 5797
 #copystats 505
-#spr1 "Extra2 Faction/kirei.png"
+#spr1 "Extra2_Faction/kirei.png"
 #name "Mad Monk"
 #fixedname "Grigori Rasputin"
 #descr "Grigori Yefimovich Rasputin was a Russian mystic and faith healer. He is best known for having befriended the imperial family of Nicholas II, the last emperor of Russia, through whom he gained considerable influence in the final years of the Russian Empire. As an alter ego, he has been merged with the host's physical body."
@@ -7041,7 +7074,7 @@ In other words, she exists infinitely within the universe that is herself."
 -- Monster 5798
 #newmonster 5798
 #copystats 505
-#spr1 "Extra2 Faction/abby.png"
+#spr1 "Extra2_Faction/abby.png"
 #name "Key to the Gate"
 #fixedname "Abigail Williams"
 #descr "Abigail Williams was a Massachusetts colonist. Along with nine-year-old Betty Parris, Abigail was among the first of the children to accuse their neighbors of witchcraft in 1692 when she was 11 or 12 years old. These accusations eventually led to the Salem witch trials."
@@ -7051,6 +7084,7 @@ In other words, she exists infinitely within the universe that is herself."
 #makemonsters5 756
 #maxage 500
 #latehero 10
+#female
 #clearmagic
 #magicskill 4 4
 #magicskill 7 1
@@ -7077,7 +7111,7 @@ In other words, she exists infinitely within the universe that is herself."
 -- Monster 5799
 #newmonster 5799
 #copystats 505
-#spr1 "Extra2 Faction/dante.png"
+#spr1 "Extra2_Faction/dante.png"
 #name "Poet"
 #fixedname "Dante Alighieri"
 #descr "Dante Alighieri is a renowned poet, philosopher, writer, and politician from medieval Italy.
@@ -7110,7 +7144,7 @@ By delivering his masterful epic Divine Comedy, he had an enormous effect in Eur
 -- Monster 5800
 #newmonster 5800
 #copystats 505
-#spr1 "Extra2 Faction/draco.png"
+#spr1 "Extra2_Faction/draco.png"
 #name "Sodom's Beast"
 #fixedname "Draco"
 #descr "One of the horns of the sixth Beast, who was defeated by another Chaldea in a parallel world. A creature born of depravity. It is said to appear and devour the wickedness of cities that have prospered, reached their apex, and fallen to corruption. Its name: Sodom's Beast. It is the Beast said to have destroyed Babylon in the New Testament."
@@ -7124,6 +7158,7 @@ By delivering his masterful epic Divine Comedy, he had an enormous effect in Eur
 #deathfire 3
 #latehero 20
 #maxage 1000
+#female
 #clearmagic
 #magicskill 2 2
 #magicskill 5 3
