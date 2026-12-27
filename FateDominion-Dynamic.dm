@@ -2072,6 +2072,7 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 #mor 15
 #prot 11
 #fear 2
+#gcost 60
 #clearweapons
 #weapon 33
 #cleararmor
@@ -2150,14 +2151,11 @@ These souls were all gathered to be a part of the Allfather's army to slaughter 
 #name "Heavy Lancer"
 #descr "An armored lancer built to break lines. The Heavy Lancer trades speed for the crushing weight of a single, unstoppable charge."
 #clearspec
-#str 14
-#hp 17
-#mor 16
 #cleararmor
 #armor 18
 #armor 118
 #armor 3
-#gcost 10030
+#gcost 10060
 #formationfighter 2
 #drawsize -70
 #end
@@ -7027,6 +7025,7 @@ In other words, she exists infinitely within the universe that is herself."
 #flying
 #heal
 #holycost 2
+#gcost 10060
 #clearweapons
 #weapon 33
 #weapon 753
